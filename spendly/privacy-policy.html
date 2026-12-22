@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Spendly</title>
+  <style>
+    :root { --primary: #0f766e; --bg: #f8fafc; --card: #ffffff; --text: #0f172a; --muted: #475569; --border: #e2e8f0; }
+    @media (prefers-color-scheme: dark) {
+      :root { --primary: #2dd4bf; --bg: #0b1120; --card: #111827; --text: #f8fafc; --muted: #94a3b8; --border: #334155; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    main { max-width: 820px; margin: 36px auto; padding: 0 20px 60px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; margin-bottom: 24px; }
+    h1 { margin: 0 0 4px; color: var(--primary); font-size: 28px; }
+    h2 { margin: 22px 0 8px; font-size: 18px; color: var(--text); }
+    p, li { color: var(--muted); }
+    ul { padding-inline-start: 22px; }
+    .meta { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+    .nav { display: flex; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; }
+    .nav a { color: var(--primary); text-decoration: none; font-weight: 600; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="nav">
+      <a href="#en">English</a>
+      <a href="#ar">العربية</a>
+      <a href="./terms.html">Terms / الشروط</a>
+      <a href="./index.html">Home</a>
+    </div>
+
+    <section id="en" class="card" dir="ltr" lang="en">
+      <h1>Privacy Policy — Spendly</h1>
+      <div class="meta">Last updated: December 22, 2026 &middot; App: <strong>Spendly: Expense &amp; Budget</strong> (<code>com.devahmedelsersy.spendly_budget</code>)</div>
+
+      <p>Spendly is designed as a <strong>100% local, offline-first personal finance notebook</strong>. We respect your privacy and do not operate servers that store your personal financial ledger.</p>
+
+      <h2>1. Information Kept Strictly on Your Device</h2>
+      <ul>
+        <li>Your transactions, wallets, balances, exchange rates, budgets, recurring bills, savings goals, personal IOUs, tags, and notes are stored locally on your device in an SQLite database.</li>
+        <li>Spendly does <strong>not</strong> connect to banks (no Open Banking), does <strong>not</strong> read SMS messages, does <strong>not</strong> require creating a Spendly account, and does <strong>not</strong> upload your financial entries to our servers.</li>
+        <li>Optional App Lock PIN hashes and biometric settings are stored strictly in secure on-device storage (Android Keystore / iOS Keychain).</li>
+      </ul>
+
+      <h2>2. Optional Local &amp; Google Drive Backups</h2>
+      <ul>
+        <li>You can export local backup files (<code>.spendlybak</code>) manually at any time, with optional password-based <strong>AES-256-GCM</strong> encryption. Spendly cannot recover your backup password.</li>
+        <li>If you are a Spendly Pro user and <strong>choose</strong> to connect Google Drive, Spendly requests access only to its hidden app-specific folder (<code>drive.appdata</code>). It never accesses your personal Drive files. Backups go directly between your device and your Google Drive account without passing through Spendly servers, and you can disconnect at any time in Settings.</li>
+      </ul>
+
+      <h2>3. Third-Party Services Used</h2>
+      <ul>
+        <li><strong>Firebase Crashlytics (Crash Diagnostics):</strong> Collects technical, non-financial crash logs only (error type, current screen route, language code, app/database version, Pro status). No transactions, amounts, notes, or wallet names are ever sent. You can opt out anytime via <em>Settings &rarr; Anonymous crash reports</em>.</li>
+        <li><strong>Google AdMob &amp; UMP Consent (Free Tier Ads):</strong> Displays ads for free users. Depending on your region, Google's User Messaging Platform (UMP) collects GDPR/US state privacy consent before showing personalized ads. AdMob may process your device's Advertising ID and IP address according to Google's Privacy Policy.</li>
+        <li><strong>Google Play Billing / RevenueCat (Subscriptions):</strong> Purchases and entitlement verification for <em>Spendly Pro</em> (monthly, yearly, lifetime) are processed directly through Google Play and RevenueCat. Spendly does not see or store payment card details.</li>
+      </ul>
+
+      <h2>4. Data Retention, Export &amp; Deletion</h2>
+      <p>Because your financial data lives locally on your device, you have full control. You can export your data as CSV/PDF or <code>.spendlybak</code>, delete individual records (with a 30-day Trash recovery window), or permanently erase everything via <em>Settings &rarr; Reset All Data</em> or by uninstalling the app. For Google Drive backups, disconnecting stops future uploads and you can delete app data from your Google account settings.</p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>Spendly is not directed to children under the age of 13 and does not knowingly collect personal information from children.</p>
+
+      <h2>6. Changes &amp; Contact</h2>
+      <p>We may update this policy as app features evolve and will update the date above. For privacy questions, contact us at: <strong>alatharx10@gmail.com</strong>.</p>
+    </section>
+
+    <section id="ar" class="card" dir="rtl" lang="ar">
+      <h1>سياسة الخصوصية — Spendly</h1>
+      <div class="meta">آخر تحديث: 22 ديسمبر 2026 &middot; التطبيق: <strong>Spendly: تنظيم المصروفات والميزانية</strong></div>
+
+      <p>صُمّم تطبيق <strong>Spendly</strong> ليكون <strong>دفتراً مالياً شخصياً محلياً يعمل بدون إنترنت بنسبة 100%</strong>. نحن نحترم خصوصيتك ولا نملك أي خوادم تُخزّن عليها بياناتك أو معاملاتك المالية.</p>
+
+      <h2>1. البيانات التي تبقى على جهازك فقط</h2>
+      <ul>
+        <li>تُحفظ جميع المعاملات والمحافظ والأرصدة وأسعار الصرف والميزانيات والاشتراكات وأهداف الادخار والديون الشخصية والوسوم والملاحظات محلياً داخل قاعدة بيانات على جهازك فقط.</li>
+        <li>لا يتصل التطبيق بالبنوك، ولا يقرأ رسائل SMS، ولا يطلب إنشاء حساب، ولا يرفع أي بيانات مالية إلى أي خادم خارجي خاص بنا.</li>
+        <li>تُحفظ بيانات قفل التطبيق (تجزئة رمز PIN وتفضيلات البصمة) داخل مساحة التخزين الآمنة في النظام فقط.</li>
+      </ul>
+
+      <h2>2. النسخ الاحتياطي المحلي والسحابي الاختياري</h2>
+      <ul>
+        <li>يمكنك إنشاء ملف نسخة احتياطية محلي (<code>.spendlybak</code>) في أي وقت مع خيار حمايته بتشفير <strong>AES-256-GCM</strong> بكلمة مرور لا يمكن للتطبيق استعادتها عند نسيانها.</li>
+        <li>في حال اختيارك (كمشترك Pro) ربط حساب <strong>Google Drive</strong>، يطلب التطبيق فقط صلاحية المجلد المخفي الخاص بالتطبيق (<code>drive.appdata</code>) دون الوصول لأي ملفات شخصية أخرى. تتم العملية مباشرةً بين جهازك وحسابك في Google Drive دون أي خادم وسيط، ويمكنك فصل الحساب في أي وقت.</li>
+      </ul>
+
+      <h2>3. خدمات الطرف الثالث المستخدمة</h2>
+      <ul>
+        <li><strong>Firebase Crashlytics (تقارير الأعطال):</strong> تجمع بيانات أعطال تقنية غير مالية فقط (نوع الخطأ، الشاشة النشطة، اللغة، إصدار التطبيق، حالة Pro) لتحسين الاستقرار. لا تُرسل أي مبالغ أو ملاحظات أو أسماء محافظ. يمكنك إيقافها في أي وقت من <em>الإعدادات &larr; تقارير الأعطال المجهولة</em>.</li>
+        <li><strong>Google AdMob و UMP (الإعلانات للنسخة المجانية):</strong> تُعرض إعلانات للمستخدمين المجانيين مع نظام موافقة الخصوصية وفق قوانين GDPR والولايات الأمريكية، وقد يُستخدم معرّف الإعلانات وفق خياراتك وسياسة خصوصية Google.</li>
+        <li><strong>Google Play Billing و RevenueCat (الاشتراكات):</strong> تُعالج عمليات الشراء والتحقق من باقة <em>Spendly Pro</em> مباشرةً عبر متجر Google Play و RevenueCat دون أن يطلع التطبيق على بيانات بطاقتك البنكية.</li>
+      </ul>
+
+      <h2>4. حفظ البيانات وتصديرها وحذفها</h2>
+      <p>بما أن بياناتك محلية بالكامل، فأنت المتحكم الوحيد فيها. يمكنك تصديرها بصيغة PDF أو CSV أو <code>.spendlybak</code>، أو استعادتها من سلة المحذوفات لمدة 30 يوماً، أو مسحها نهائياً عبر <em>الإعدادات &larr; مسح جميع البيانات</em> أو بحذف التطبيق.</p>
+
+      <h2>5. خصوصية الأطفال</h2>
+      <p>التطبيق غير موجّه للأطفال دون سن 13 عاماً ولا يجمع منهم أي بيانات شخصية عن قصد.</p>
+
+      <h2>6. التحديثات والتواصل</h2>
+      <p>قد نقوم بتحديث هذه السياسة عند إضافة ميزات جديدة مع تحديث تاريخ المراجعة أعلاه. لأي استفسار يتعلق بالخصوصية تواصل معنا عبر: <strong>alatharx10@gmail.com</strong>.</p>
+    </section>
+  </main>
+</body>
+</html>
