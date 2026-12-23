@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlayBox — Privacy Policy / سياسة الخصوصية</title>
+  <link rel="canonical" href="https://ahmedelsersyx10.github.io/playbox/privacy.html" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary-text: #a5b4fc;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --border: #cbd5e1;
+        --text: #0f172a;
+        --muted: #475569;
+        --primary-text: #4338ca;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+    a { color: var(--primary-text); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.75rem; }
+    h2 { margin: 24px 0 8px; font-size: 1.2rem; }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.94rem; margin: 0; }
+    ul { padding-inline-start: 22px; }
+    code {
+      background: rgba(148, 163, 184, 0.16);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="./">← PlayBox Home</a>
+      <a href="#arabic">العربية</a>
+    </header>
+
+    <article class="card" lang="en" dir="ltr">
+      <h1>PlayBox — Privacy Policy</h1>
+      <p class="meta"><strong>Effective Date:</strong> December 23, 2026 &nbsp;|&nbsp; <strong>App:</strong> PlayBox (<code>com.playbox.offlinegames</code>)</p>
+      <p class="meta"><strong>Contact:</strong> <a href="mailto:alatharx10@gmail.com">alatharx10@gmail.com</a></p>
+
+      <h2>1. Overview</h2>
+      <p>PlayBox is an offline-first collection of classic mini-games. We designed PlayBox so you can play immediately with no account required and minimal data collection.</p>
+
+      <h2>2. Local Storage</h2>
+      <p>All core game progress, active sessions, statistics, favorites, Daily Trio streak records, theme/palette preferences, and accessibility settings are stored <strong>locally on your device</strong> (using Hive and SharedPreferences). This data works completely offline and stays on your device unless you export a local backup or opt in to platform cloud sync.</p>
+
+      <h2>3. Optional Cloud Sync &amp; Leaderboards</h2>
+      <p>If you sign in to <strong>Google Play Games</strong> (Android) or <strong>Game Center</strong> (iOS), PlayBox optionally stores a compact progress snapshot (statistics, unlocked palettes, favorites, Daily Trio state, active game saves, and deletion timestamps) in your platform cloud account and submits high scores to platform leaderboards. Cloud sync never blocks offline play.</p>
+
+      <h2>4. Advertising &amp; Consent (Google AdMob &amp; UMP)</h2>
+      <p>PlayBox displays optional and capped ads powered by <strong>Google AdMob</strong>:</p>
+      <ul>
+        <li>Banner ads, rate-limited interstitial ads, app-open ads (protected on first launch), and optional rewarded video ads for extra helpers or board palettes.</li>
+        <li>In regions requiring consent (such as the EEA/UK), PlayBox uses Google's <strong>User Messaging Platform (UMP)</strong> before requesting personalized ads. You can revisit your choice anytime under <strong>Settings → Privacy options</strong>.</li>
+        <li>Purchasing <strong>Remove Ads</strong> disables banner, interstitial, and app-open ads and unlocks helper actions and palettes without watching ads.</li>
+      </ul>
+
+      <h2>5. In-App Purchases</h2>
+      <p>The optional one-time <strong>Remove Ads</strong> purchase (<code>playbox_remove_ads</code>) is processed securely by <strong>Google Play Billing</strong> (Android) or the <strong>Apple App Store</strong> (iOS). PlayBox does not collect or store payment card or banking information.</p>
+
+      <h2>6. Analytics &amp; Crash Diagnostics (Firebase)</h2>
+      <p>When Firebase is enabled in production builds, PlayBox uses:</p>
+      <ul>
+        <li><strong>Firebase Analytics</strong> to understand aggregated, non-personally-identifiable gameplay events (such as game starts, completions, and helper usage).</li>
+        <li><strong>Firebase Crashlytics</strong> to receive anonymous crash logs and diagnostic stack traces so we can fix bugs and improve stability.</li>
+      </ul>
+
+      <h2>7. Your Choices &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>Reset per-game stats:</strong> Open <strong>Statistics</strong>, tap the delete icon on any game, and confirm. Deletion timestamps are synced to prevent deleted stats from reappearing.</li>
+        <li><strong>Clear all local data:</strong> Use the Clear All Data option inside <strong>Settings</strong>, clear app storage in system settings, or uninstall PlayBox.</li>
+        <li><strong>Manage ad privacy:</strong> Use <strong>Settings → Privacy options</strong> (when applicable in your region) or your device's advertising ID settings.</li>
+      </ul>
+
+      <h2>8. Children's Privacy</h2>
+      <p>PlayBox is intended for a general audience (ages 13+) and does not knowingly collect personal information from children under 13.</p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy as features evolve (for example, when Firebase telemetry is enabled). Material updates will be reflected at this URL and inside the app's Privacy Policy summary.</p>
+    </article>
+
+    <article class="card" id="arabic" lang="ar" dir="rtl">
+      <h1>سياسة الخصوصية — PlayBox</h1>
+      <p class="meta"><strong>تاريخ السريان:</strong> 23 ديسمبر 2026 &nbsp;|&nbsp; <strong>التطبيق:</strong> PlayBox (<code>com.playbox.offlinegames</code>)</p>
+      <p class="meta"><strong>التواصل:</strong> <a href="mailto:alatharx10@gmail.com">alatharx10@gmail.com</a></p>
+
+      <h2>1. نظرة عامة</h2>
+      <p>تطبيق <strong>PlayBox</strong> هو مجموعة ألعاب كلاسيكية تعمل أولًا بدون إنترنت. صُمم التطبيق لتبدأ اللعب فورًا دون الحاجة لإنشاء حساب وبأقل قدر ممكن من جمع البيانات.</p>
+
+      <h2>2. التخزين المحلي</h2>
+      <p>تُحفظ جميع بيانات اللعب الأساسية، والجلسات النشطة، والإحصائيات، والمفضلة، وسجل التحدي اليومي، وإعدادات المظهر ولوحات الألوان، وإمكانية الوصول <strong>محليًا على جهازك</strong> (عبر Hive وSharedPreferences). تعمل هذه البيانات بالكامل بدون إنترنت وتبقى على جهازك ما لم تصدّر نسخة احتياطية محلية أو تستخدم المزامنة السحابية الاختيارية.</p>
+
+      <h2>3. المزامنة السحابية ولوحات الصدارة الاختيارية</h2>
+      <p>إذا سجّلت الدخول إلى <strong>Google Play Games</strong> (على Android) أو <strong>Game Center</strong> (على iOS)، قد يحفظ التطبيق اختياريًا لقطة تقدم مدمجة (الإحصائيات، اللوحات المفتوحة، المفضلة، التحدي اليومي، الجلسات المحفوظة، وطوابع الحذف الزمنية) في حسابك السحابي ويرسل أعلى النتائج للوحات الصدارة. المزامنة اختيارية ولا تمنع اللعب أوفلاين.</p>
+
+      <h2>4. الإعلانات وإدارة الموافقة (Google AdMob وUMP)</h2>
+      <p>يعرض PlayBox إعلانات محدودة ومنضبطة عبر <strong>Google AdMob</strong>:</p>
+      <ul>
+        <li>إعلانات بانر، وإعلانات فاصلة بحدود زمنية، وإعلانات فتح التطبيق (محمية في الجلسة الأولى)، وإعلانات مكافأة اختيارية للمساعدات الإضافية أو لوحات الألوان.</li>
+        <li>في المناطق التي تتطلب الموافقة (مثل الاتحاد الأوروبي والمملكة المتحدة)، يستخدم التطبيق منصة <strong>UMP</strong> من Google قبل طلب الإعلانات المخصصة. يمكنك تعديل اختيارك في أي وقت عبر <strong>الإعدادات ← خيارات الخصوصية</strong>.</li>
+        <li>شراء <strong>إزالة الإعلانات</strong> يعطّل إعلانات البانر والفاصلة وفتح التطبيق، ويفتح المساعدات واللوحات مجانًا بدون مشاهدة إعلانات.</li>
+      </ul>
+
+      <h2>5. المشتريات داخل التطبيق</h2>
+      <p>تُعالج عملية الشراء الاختيارية لمرة واحدة <strong>إزالة الإعلانات</strong> (<code>playbox_remove_ads</code>) بشكل آمن عبر <strong>Google Play Billing</strong> أو <strong>Apple App Store</strong>. لا يجمع التطبيق ولا يخزن أي بيانات بطاقات دفع أو حسابات بنكية.</p>
+
+      <h2>6. التحليلات وتشخيص الأعطال (Firebase)</h2>
+      <p>عند تفعيل Firebase في نسخ الإنتاج، يستخدم التطبيق:</p>
+      <ul>
+        <li><strong>Firebase Analytics</strong> لفهم أحداث اللعب المجمّعة وغير المحدِّدة للهوية الشخصية (مثل بدء الجولات أو إكمالها واستخدام المساعدات).</li>
+        <li><strong>Firebase Crashlytics</strong> لاستقبال تقارير الأعطال المجهولة لإصلاح الأخطاء وتحسين الاستقرار.</li>
+      </ul>
+
+      <h2>7. خياراتك وحذف البيانات</h2>
+      <ul>
+        <li><strong>مسح إحصائيات أي لعبة:</strong> افتح شاشة <strong>الإحصائيات</strong> واضغط أيقونة الحذف بجانب اللعبة ثم أكّد. تُسجَّل طوابع زمنية للحذف لضمان عدم عودة البيانات المحذوفة من السحابة.</li>
+        <li><strong>مسح جميع البيانات المحلية:</strong> استخدم خيار مسح البيانات في <strong>الإعدادات</strong>، أو امسح بيانات التطبيق من إعدادات الجهاز، أو أزل تثبيت التطبيق.</li>
+        <li><strong>إدارة خصوصية الإعلانات:</strong> عبر <strong>الإعدادات ← خيارات الخصوصية</strong> (حيثما ينطبق) أو إعدادات معرّف الإعلانات في جهازك.</li>
+      </ul>
+
+      <h2>8. خصوصية الأطفال</h2>
+      <p>التطبيق موجّه للجمهور العام (13 عامًا فأكثر) ولا يجمع عن قصد بيانات شخصية من الأطفال دون 13 عامًا.</p>
+
+      <h2>9. التحديثات على هذه السياسة</h2>
+      <p>قد نحدّث هذه السياسة مع تطور الميزات (مثل تفعيل Firebase فعليًا). ستُعكس أي تغييرات جوهرية على هذا الرابط وضمن ملخص سياسة الخصوصية داخل التطبيق.</p>
+    </article>
+  </div>
+</body>
+</html>

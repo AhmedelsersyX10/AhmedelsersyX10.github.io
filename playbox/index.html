@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlayBox — Offline No WiFi Games</title>
+  <link rel="canonical" href="https://ahmedelsersyx10.github.io/playbox/" />
+  <meta name="description" content="PlayBox is a fast, offline-first collection of 6 classic mini-games with Daily Trio challenges, 5 palettes, and accessibility support." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #273449;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #4f46e5;
+      --primary-text: #a5b4fc;
+      --accent: #14b8a6;
+      --gold: #f59e0b;
+      --coral: #fb7185;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --surface: #ffffff;
+        --surface-2: #f1f5f9;
+        --border: #cbd5e1;
+        --text: #0f172a;
+        --muted: #475569;
+        --primary: #4f46e5;
+        --primary-text: #4338ca;
+        --accent: #0f766e;
+        --gold: #b45309;
+        --coral: #e11d48;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0 28px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.25rem;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    a.link {
+      color: var(--primary-text);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    a.link:hover { text-decoration: underline; }
+    button.lang-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .hero {
+      padding: 48px 0 36px;
+      display: grid;
+      gap: 20px;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.9rem, 4vw, 2.8rem);
+      line-height: 1.2;
+    }
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 680px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .badge {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.1rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .dot {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-inline-end: 8px;
+    }
+    section { margin-top: 40px; }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.4rem;
+    }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.92rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    [data-lang="ar"] { display: none; }
+    html[lang="ar"] [data-lang="en"] { display: none; }
+    html[lang="ar"] [data-lang="ar"] { display: revert; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./">
+        <svg width="36" height="36" viewBox="0 0 108 108" aria-hidden="true">
+          <rect width="108" height="108" rx="24" fill="#0F172A" stroke="#334155" stroke-width="3" />
+          <rect x="16" y="16" width="76" height="76" rx="16" fill="#1E293B" />
+          <rect x="24" y="24" width="26" height="26" rx="7" fill="#6366F1" />
+          <rect x="31" y="31" width="12" height="12" rx="3" fill="#FFFFFF" fill-opacity="0.22" />
+          <rect x="58" y="24" width="26" height="26" rx="7" fill="#14B8A6" />
+          <circle cx="71" cy="37" r="6" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.9" />
+          <rect x="24" y="58" width="26" height="26" rx="7" fill="#F59E0B" />
+          <circle cx="32" cy="66" r="2.6" fill="#FFFFFF" fill-opacity="0.9" />
+          <circle cx="42" cy="66" r="2.6" fill="#FFFFFF" fill-opacity="0.9" />
+          <circle cx="32" cy="76" r="2.6" fill="#FFFFFF" fill-opacity="0.9" />
+          <circle cx="42" cy="76" r="2.6" fill="#FFFFFF" fill-opacity="0.9" />
+          <rect x="58" y="58" width="26" height="26" rx="7" fill="#FB7185" />
+          <polygon points="67,64 78,71 67,78" fill="#FFFFFF" fill-opacity="0.95" />
+        </svg>
+        <span>PlayBox</span>
+      </a>
+      <div class="nav-actions">
+        <a class="link" href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="ar">الخصوصية</span></a>
+        <a class="link" href="terms.html"><span data-lang="en">Terms</span><span data-lang="ar">الشروط</span></a>
+        <button class="lang-btn" id="langToggle" type="button">العربية</button>
+      </div>
+    </header>
+
+    <main>
+      <div class="hero">
+        <h1 data-lang="en">6 Classic Offline Mini-Games. Zero Account Required.</h1>
+        <h1 data-lang="ar">6 ألعاب كلاسيكية بدون إنترنت. بدون تسجيل دخول.</h1>
+        <p data-lang="en">PlayBox is a fast, lightweight offline game collection built for flights, commutes, and quick breaks — with an Offline Daily Trio, 5 Light &amp; Dark palettes, full accessibility support, and fair ads.</p>
+        <p data-lang="ar">تطبيق PlayBox هو صندوق ألعاب سريع وخفيف يعمل بالكامل بدون إنترنت للسفر والمواصلات وأوقات الاستراحة — مع التحدي اليومي الثلاثي، 5 لوحات ألوان للوضعين الفاتح والداكن، دعم كامل لإمكانية الوصول، وإعلانات عادلة.</p>
+        <div class="badges">
+          <span class="badge"><span data-lang="en">100% Offline-First</span><span data-lang="ar">يعمل 100% بدون نت</span></span>
+          <span class="badge"><span data-lang="en">No Account Required</span><span data-lang="ar">بدون حساب إجباري</span></span>
+          <span class="badge"><span data-lang="en">10 Languages &amp; RTL</span><span data-lang="ar">10 لغات ودعم عربي أصيل</span></span>
+          <span class="badge"><span data-lang="en">Offline Daily Trio</span><span data-lang="ar">التحدي اليومي الثلاثي</span></span>
+        </div>
+      </div>
+
+      <section>
+        <h2 data-lang="en">Included Games</h2>
+        <h2 data-lang="ar">الألعاب المتوفرة</h2>
+        <div class="grid">
+          <div class="card">
+            <h3><span class="dot" style="background:#14b8a6"></span>Water Sort</h3>
+            <p data-lang="en">Verified solvable levels, par star ratings, level map, smart hints, and free offline undos.</p>
+            <p data-lang="ar">مراحل مضمونة الحل، تقييم بالنجوم، خريطة مراحل، تلميحات ذكية، وتراجع مجاني بدون نت.</p>
+          </div>
+          <div class="card">
+            <h3><span class="dot" style="background:#6366f1"></span>Block Puzzle 8×8</h3>
+            <p data-lang="en">Smooth drag-and-drop placement, combo streaks, color-matched clear particles, and one-time revive.</p>
+            <p data-lang="ar">سحب وإفلات سلس، سلاسل كومبو، جزيئات مسح ملونة، وإنعاش لمرة واحدة.</p>
+          </div>
+          <div class="card">
+            <h3><span class="dot" style="background:#f59e0b"></span>2048</h3>
+            <p data-lang="en">Fluid merge animations, floating score popups, optional D-pad, and free offline undo.</p>
+            <p data-lang="ar">حركات دمج انسيابية، فقاعات نقاط طائرة، أزرار اتجاه اختيارية، وتراجع مجاني أوفلاين.</p>
+          </div>
+          <div class="card">
+            <h3><span class="dot" style="background:#a5b4fc"></span>Sudoku</h3>
+            <p data-lang="en">4 difficulties, Logic Coach teaching hints, auto-notes, redo, pause, and palette theming.</p>
+            <p data-lang="ar">4 مستويات صعوبة، مدرب تلميحات منطقي، ملاحظات تلقائية، إعادة، إيقاف مؤقت، وتنسيق بالألوان.</p>
+          </div>
+          <div class="card">
+            <h3><span class="dot" style="background:#fb7185"></span>Connect 4</h3>
+            <p data-lang="en">Fast bitboard AI with 3 difficulties, opening variety, bot-plays-first option, and 2-player local mode.</p>
+            <p data-lang="ar">ذكاء اصطناعي سريع بـ 3 مستويات، تنويع افتتاحيات، خيار بدء البوت أولًا، ولعب محلي لشخصين.</p>
+          </div>
+          <div class="card">
+            <h3><span class="dot" style="background:#22c55e"></span>Snake</h3>
+            <p data-lang="en">Classic &amp; Zen wrap-around modes, smooth connected body, relaxed speed option, and instant D-pad.</p>
+            <p data-lang="ar">وضع كلاسيكي ووضع Zen بدون جدران، جسم متصل سلس، خيار سرعة مريحة، واستجابة فورية.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 data-lang="en">Privacy &amp; Support</h2>
+        <h2 data-lang="ar">الخصوصية والدعم</h2>
+        <p data-lang="en">All progress, stats, favorites, and settings stay locally on your device. Optional cloud sync uses Google Play Games (Android) or Game Center (iOS). Read our <a class="link" href="privacy.html">Privacy Policy</a> and <a class="link" href="terms.html">Terms of Use</a>, or reach us at <a class="link" href="mailto:alatharx10@gmail.com">alatharx10@gmail.com</a>.</p>
+        <p data-lang="ar">تُحفظ جميع بيانات التقدم والإحصائيات والمفضلة والإعدادات محليًا على جهازك. المزامنة السحابية اختيارية عبر Google Play Games أو Game Center. اطّلع على <a class="link" href="privacy.html">سياسة الخصوصية</a> و<a class="link" href="terms.html">شروط الاستخدام</a>، أو تواصل معنا عبر <a class="link" href="mailto:alatharx10@gmail.com">alatharx10@gmail.com</a>.</p>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 PlayBox (com.playbox.offlinegames)</span>
+      <span><a class="link" href="privacy.html">Privacy Policy</a> · <a class="link" href="terms.html">Terms</a> · <a class="link" href="../app-ads.txt">app-ads.txt</a></span>
+    </footer>
+  </div>
+
+  <script>
+    const btn = document.getElementById('langToggle');
+    const html = document.documentElement;
+    function setLang(lang) {
+      html.lang = lang;
+      html.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      btn.textContent = lang === 'ar' ? 'English' : 'العربية';
+      try { localStorage.setItem('pb_lang', lang); } catch (_) {}
+    }
+    const saved = (() => { try { return localStorage.getItem('pb_lang'); } catch (_) { return null; } })();
+    if (saved === 'ar' || (!saved && (navigator.language || '').startsWith('ar'))) {
+      setLang('ar');
+    }
+    btn.addEventListener('click', () => setLang(html.lang === 'ar' ? 'en' : 'ar'));
+  </script>
+</body>
+</html>
