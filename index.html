@@ -1,15 +1,462 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta http-equiv="refresh" content="0; url=https://ahmedelsersyx10.github.io/snapsave-releases/" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SnapSave</title>
+  <title>الأثر — استوديو تطوير تطبيقات الموبايل</title>
+  <meta name="description" content="مجموعة تطبيقات الأثر: تطبيقات قرآنية وإسلامية متقنة، وأدوات إنتاجية وألعاب كلاسيكية تحترم الخصوصية وتعمل دون اتصال." />
+  <link rel="canonical" href="https://ahmedelsersyx10.github.io/" />
+  <meta property="og:title" content="Al-Athar — Independent Mobile App Studio" />
+  <meta property="og:description" content="Al-Athar builds quiet, offline-first Islamic companions, productivity utilities, and classic games designed with respect for privacy." />
+  <meta property="og:image" content="https://ahmedelsersyx10.github.io/assets/icons/itqan.webp" />
+  <meta name="theme-color" content="#f7f4ee" />
+  <link rel="icon" href="assets/icons/itqan.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="assets/css/core.css" />
   <script>
-    window.location.replace('https://ahmedelsersyx10.github.io/snapsave-releases/');
+  (function(){
+    var d=document.documentElement;
+    var q=new URLSearchParams(location.search).get('lang');
+    var l=q==='en'||q==='ar'?q:(function(){try{return localStorage.getItem('alathar_lang')}catch(e){return null}})();
+    if(l!=='en'&&l!=='ar'){l='ar';}
+    d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    var t=null;try{t=localStorage.getItem('alathar_theme')}catch(e){}
+    if(t!=='dark'&&t!=='light'){t='light';}
+    d.setAttribute('data-theme',t);
+  })();
   </script>
 </head>
-<body style="background:#05070A;color:#F3F6FA;font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;">
-  <p><a href="https://ahmedelsersyx10.github.io/snapsave-releases/" style="color:#00D4B8;">الانتقال إلى صفحة SnapSave الرسمية...</a></p>
+<body data-title-ar="الأثر — استوديو تطوير تطبيقات الموبايل" data-title-en="Al-Athar — Independent Mobile App Studio">
+  <a class="skip-link" href="#main"><span class="lang-ar">تخطي إلى المحتوى</span><span class="lang-en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="container header-inner">
+      
+        <a class="brand-mark" href="">
+          <svg class="brand-logo-svg" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="currentColor"/><path d="M16 7.5 23.5 16 16 24.5 8.5 16Z" fill="none" stroke="var(--bg)" stroke-width="2"/><circle cx="16" cy="16" r="2.2" fill="var(--bg)"/></svg>
+          <span><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+        </a>
+      
+        <nav class="nav-links" aria-label="Main">
+          <a class="nav-link" href="#apps"><span class="lang-ar">التطبيقات</span><span class="lang-en">Apps</span></a>
+          <a class="nav-link" href="#principles"><span class="lang-ar">المبادئ</span><span class="lang-en">Principles</span></a>
+          <a class="nav-link" href="#directory"><span class="lang-ar">الدليل القانوني</span><span class="lang-en">Legal Directory</span></a>
+          <a class="nav-link" href="mailto:alatharx10@gmail.com"><span class="lang-ar">تواصل</span><span class="lang-en">Contact</span></a>
+        </nav>
+      <div class="nav-actions">
+        <button class="ctrl-btn ctrl-btn-icon" type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <span data-icon-moon><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          <span data-icon-sun style="display:none"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.93 7.07 1.41-1.41m11.32-11.32 1.41-1.41"/></svg></span>
+        </button>
+        <button class="ctrl-btn" type="button" data-lang-toggle aria-label="Switch language to English">EN</button>
+        <button class="ctrl-btn ctrl-btn-icon menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Menu">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" data-mobile-drawer>
+      
+        <a href="#apps"><span class="lang-ar">التطبيقات</span><span class="lang-en">Apps</span></a>
+        <a href="#principles"><span class="lang-ar">المبادئ</span><span class="lang-en">Principles</span></a>
+        <a href="#directory"><span class="lang-ar">الدليل القانوني</span><span class="lang-en">Legal Directory</span></a>
+        <a href="mailto:alatharx10@gmail.com"><span class="lang-ar">تواصل معنا</span><span class="lang-en">Contact</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="studio-hero">
+      <div class="container studio-hero-grid">
+        <div>
+          <div class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span><span class="lang-ar">الأثر · استوديو منتجات مستقلة</span><span class="lang-en">Al-Athar · Independent product studio</span></span>
+          </div>
+          <h1 class="hero-title"><span class="lang-ar">تطبيقات هادئة، متقنة، تحترم خصوصيتك</span><span class="lang-en">Quiet, crafted apps built to respect your privacy</span></h1>
+          <p class="hero-lead"><span class="lang-ar">نصمم تطبيقات عملية في مسارين واضحين: رفقاء القرآن الكريم والحياة الإسلامية اليومية، وأدوات إنتاجية وألعاب خفيفة تعمل بسلاسة دون اتصال بالإنترنت.</span><span class="lang-en">We craft focused software across two wings: calm Quran and Islamic companions, and dependable offline utilities and classic games.</span></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#apps">
+              <span><span class="lang-ar">استكشف التطبيقات الثمانية</span><span class="lang-en">Explore all 8 apps</span></span>
+              <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="mailto:alatharx10@gmail.com"><span class="lang-ar">تواصل مع الأثر</span><span class="lang-en">Contact Al-Athar</span></a>
+          </div>
+        </div>
+
+        <div class="cabinet" aria-label="Al-Athar App Showcase">
+          <div class="cabinet-head">
+            <span><span class="lang-ar">منظومة الأثر</span><span class="lang-en">Product catalog</span></span>
+            <span class="mono">8 apps · 2 wings</span>
+          </div>
+          <div class="cabinet-grid">
+            <a class="cabinet-tile" href="./ayaat/"><img src="./assets/icons/ayaat.webp" alt="Ayaat" width="60" height="60" /><span><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></span></a><a class="cabinet-tile" href="./ghaith/"><img src="./assets/icons/ghaith.webp" alt="Ghaith Muslim" width="60" height="60" /><span><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></span></a><a class="cabinet-tile" href="./itqan/"><img src="./assets/icons/itqan.webp" alt="Itqan" width="60" height="60" /><span><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></span></a><a class="cabinet-tile" href="./atheer/"><img src="./assets/icons/atheer.webp" alt="Atheer" width="60" height="60" /><span><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></span></a><a class="cabinet-tile" href="./spendly/"><img src="./assets/icons/spendly.webp" alt="Spendly" width="60" height="60" /><span><span class="lang-ar">Spendly</span><span class="lang-en">Spendly</span></span></a><a class="cabinet-tile" href="./snappdf/"><img src="./assets/icons/snappdf.webp" alt="SnapPDF" width="60" height="60" /><span><span class="lang-ar">SnapPDF</span><span class="lang-en">SnapPDF</span></span></a><a class="cabinet-tile" href="./snapsave/"><img src="./assets/icons/snapsave.webp" alt="SnapSave" width="60" height="60" /><span><span class="lang-ar">SnapSave</span><span class="lang-en">SnapSave</span></span></a><a class="cabinet-tile" href="./playbox/"><img src="./assets/icons/playbox.webp" alt="PlayBox" width="60" height="60" /><span><span class="lang-ar">PlayBox</span><span class="lang-en">PlayBox</span></span></a>
+          </div>
+          <div class="cabinet-foot">
+            <span><span class="lang-ar">اضغط على أي تطبيق لفتح صفحته الخاصة</span><span class="lang-en">Select any app to open its dedicated page</span></span>
+            <a class="text-link" href="https://ahmedelsersyx10.github.io/snapsave-releases/"><span class="lang-ar">إصدارات SnapSave</span><span class="lang-en">SnapSave Releases</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics-strip" aria-label="Studio summary">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-cell">
+            <div class="metric-val">8</div>
+            <div class="metric-label"><span class="lang-ar">تطبيقات منشورة وقيد الإطلاق</span><span class="lang-en">Published & flagship apps</span></div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">2</div>
+            <div class="metric-label"><span class="lang-ar">مسارات منتج متخصصة</span><span class="lang-en">Dedicated product wings</span></div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">14–23</div>
+            <div class="metric-label"><span class="lang-ar">لغة في أبرز التطبيقات</span><span class="lang-en">Supported languages range</span></div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-val">Local</div>
+            <div class="metric-label"><span class="lang-ar">أولوية التخزين على الجهاز</span><span class="lang-en">Offline-first data design</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">المنتجات</span><span class="lang-en">Portfolio</span></div>
+            <h2 class="section-title"><span class="lang-ar">لكل تطبيق صفحته وهويته وروابطه الخاصة</span><span class="lang-en">Every app carries its own identity and links</span></h2>
+            <p class="section-desc"><span class="lang-ar">صُممت كل صفحة بهوية التطبيق الفعلية وألوانه وخصائصه ووثائقه القانونية الموثقة.</span><span class="lang-en">Each page uses the app’s authentic palette, verified capabilities, and dedicated legal documents.</span></p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter apps">
+            <button class="filter-tab is-active" type="button" data-filter="all" role="tab" aria-selected="true"><span class="lang-ar">الكل</span><span class="lang-en">All</span></button>
+            <button class="filter-tab" type="button" data-filter="islamic" role="tab" aria-selected="false"><span class="lang-ar">إسلامية وقرآنية</span><span class="lang-en">Islamic & Quran</span></button>
+            <button class="filter-tab" type="button" data-filter="tools" role="tab" aria-selected="false"><span class="lang-ar">الأدوات</span><span class="lang-en">Utilities</span></button>
+            <button class="filter-tab" type="button" data-filter="games" role="tab" aria-selected="false"><span class="lang-ar">الألعاب</span><span class="lang-en">Games</span></button>
+          </div>
+        </div>
+
+        <div class="wing-block" data-wing="islamic">
+          <div class="wing-header">
+            <h3 class="wing-title"><span class="lang-ar">المسار الأول — التطبيقات الإسلامية والقرآنية</span><span class="lang-en">Wing 1 — Quran & Islamic Companions</span></h3>
+            <span class="wing-count">04</span>
+          </div>
+          <div class="apps-grid">
+            
+          <article class="app-card reveal" data-category="islamic" style="--card-accent:#007330;--card-accent-dark:#6bc48c">
+            <div class="app-card-top">
+              <div class="app-card-id">
+                <img class="app-card-icon" src="./assets/icons/ayaat.webp" alt="Ayaat" width="56" height="56" loading="lazy" />
+                <div>
+                  <h3 class="app-card-name"><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></h3>
+                  <div class="app-card-cat"><span class="swatch-dot" aria-hidden="true"></span><span><span class="lang-ar">إسلامية وقرآنية</span><span class="lang-en">Islamic & Quran</span></span></div>
+                </div>
+              </div>
+              <span class="app-card-badge"><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span>
+            </div>
+            <p class="app-card-desc"><span class="lang-ar">اقرأ المصحف مع التفسير الميسّر والسعدي وابن كثير والطبري بدون إنترنت، مع تلاوة صوتية، وورد الختمة، ومراجعة الحفظ دون إعلانات.</span><span class="lang-en">Read the Mushaf with offline Tafsir (Al-Muyassar, Al-Saadi, Ibn Kathir & Al-Tabari), audio recitations, Khatmah, and Hifz review.</span></p>
+            <div class="app-card-media"><img class="lang-ar" src="./assets/media/ayaat-feature-ar.webp" alt="آيات" loading="lazy" /><img class="lang-en" src="./assets/media/ayaat-feature-en.webp" alt="Ayaat" loading="lazy" /></div>
+            <div class="app-card-meta"><span class="meta-chip"><span class="lang-ar">تفسير بدون إنترنت</span><span class="lang-en">604 pages</span></span><span class="meta-chip"><span class="lang-ar">17 لغة</span><span class="lang-en">17 languages</span></span><span class="meta-chip"><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Local-only data</span></span></div>
+            <div class="app-card-foot">
+              <a class="text-link text-link-strong" href="./ayaat/">
+                <span><span class="lang-ar">استعراض صفحة التطبيق</span><span class="lang-en">Explore app page</span></span>
+                <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <div class="card-foot-links">
+                <a class="text-link" href="./ayaat/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+                <a class="text-link" href="./ayaat/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="app-card reveal" data-category="islamic" style="--card-accent:#6a1e2c;--card-accent-dark:#e08896">
+            <div class="app-card-top">
+              <div class="app-card-id">
+                <img class="app-card-icon" src="./assets/icons/ghaith.webp" alt="Ghaith Muslim" width="56" height="56" loading="lazy" />
+                <div>
+                  <h3 class="app-card-name"><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></h3>
+                  <div class="app-card-cat"><span class="swatch-dot" aria-hidden="true"></span><span><span class="lang-ar">إسلامية وقرآنية</span><span class="lang-en">Islamic & Quran</span></span></div>
+                </div>
+              </div>
+              <span class="app-card-badge"><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span>
+            </div>
+            <p class="app-card-desc"><span class="lang-ar">اقرأ القرآن واستمع إلى 246 قارئاً و179 إذاعة قرآن، مع مواقيت الصلاة، والأذكار، والأربعين النووية، وغريب القرآن، والتقويم الهجري.</span><span class="lang-en">Read the Quran, listen to 246 reciters and 179 radio stations, check prayer times, daily adhkar, Hadith, and Quran vocabulary.</span></p>
+            <div class="app-card-media"><img class="lang-ar" src="./assets/media/ghaith-feature-ar.webp" alt="غيث المسلم" loading="lazy" /><img class="lang-en" src="./assets/media/ghaith-feature-en.webp" alt="Ghaith Muslim" loading="lazy" /></div>
+            <div class="app-card-meta"><span class="meta-chip"><span class="lang-ar">246 قارئاً</span><span class="lang-en">246 reciters</span></span><span class="meta-chip"><span class="lang-ar">179 إذاعة</span><span class="lang-en">179 radios</span></span><span class="meta-chip"><span class="lang-ar">15 لغة</span><span class="lang-en">15 languages</span></span></div>
+            <div class="app-card-foot">
+              <a class="text-link text-link-strong" href="./ghaith/">
+                <span><span class="lang-ar">استعراض صفحة التطبيق</span><span class="lang-en">Explore app page</span></span>
+                <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <div class="card-foot-links">
+                <a class="text-link" href="./ghaith/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+                <a class="text-link" href="./ghaith/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="app-card reveal" data-category="islamic" style="--card-accent:#0353a4;--card-accent-dark:#6eb0f7">
+            <div class="app-card-top">
+              <div class="app-card-id">
+                <img class="app-card-icon" src="./assets/icons/itqan.webp" alt="Itqan" width="56" height="56" loading="lazy" />
+                <div>
+                  <h3 class="app-card-name"><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></h3>
+                  <div class="app-card-cat"><span class="swatch-dot" aria-hidden="true"></span><span><span class="lang-ar">إسلامية وقرآنية</span><span class="lang-en">Islamic & Quran</span></span></div>
+                </div>
+              </div>
+              <span class="app-card-badge"><span class="lang-ar">مجاني دون إنترنت</span><span class="lang-en">100% Offline</span></span>
+            </div>
+            <p class="app-card-desc"><span class="lang-ar">تسميع القرآن بالصوت على جهازك، اختبارات حفظ ومراجعة ومتشابهات، وخريطة إتقان للمصحف دون إنترنت أو إعلانات.</span><span class="lang-en">604-page Madina Mushaf, 100% on-device voice Tasmee, 10 interactive test types, spaced repetition review, and a mistakes notebook.</span></p>
+            <div class="app-card-media"><img class="lang-ar" src="./assets/media/itqan-feature-ar.webp" alt="إتقان" loading="lazy" /><img class="lang-en" src="./assets/media/itqan-feature-en.webp" alt="Itqan" loading="lazy" /></div>
+            <div class="app-card-meta"><span class="meta-chip"><span class="lang-ar">دون إذن إنترنت</span><span class="lang-en">No internet perm</span></span><span class="meta-chip"><span class="lang-ar">14 لغة</span><span class="lang-en">14 languages</span></span><span class="meta-chip"><span class="lang-ar">تسميع محلي</span><span class="lang-en">On-device voice</span></span></div>
+            <div class="app-card-foot">
+              <a class="text-link text-link-strong" href="./itqan/">
+                <span><span class="lang-ar">استعراض صفحة التطبيق</span><span class="lang-en">Explore app page</span></span>
+                <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <div class="card-foot-links">
+                <a class="text-link" href="./itqan/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+                <a class="text-link" href="./itqan/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="app-card reveal" data-category="islamic" style="--card-accent:#087a46;--card-accent-dark:#3ee096">
+            <div class="app-card-top">
+              <div class="app-card-id">
+                <img class="app-card-icon" src="./assets/icons/atheer.webp" alt="Atheer" width="56" height="56" loading="lazy" />
+                <div>
+                  <h3 class="app-card-name"><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></h3>
+                  <div class="app-card-cat"><span class="swatch-dot" aria-hidden="true"></span><span><span class="lang-ar">إسلامية وقرآنية</span><span class="lang-en">Islamic & Quran</span></span></div>
+                </div>
+              </div>
+              <span class="app-card-badge"><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span>
+            </div>
+            <p class="app-card-desc"><span class="lang-ar">القرآن بصوت 244 قارئاً مع عرض الآيات، وتنزيل السور، وأصوات الطبيعة، ومؤقت النوم، وحلقات تكرار A-B واستوديو المقاطع.</span><span class="lang-en">244 Quran reciters with verse display, offline Surah downloads, nature sounds, sleep timer, A-B loops, and verse video export.</span></p>
+            <div class="app-card-media"><img class="lang-ar" src="./assets/media/atheer-feature-ar.webp" alt="أثير" loading="lazy" /><img class="lang-en" src="./assets/media/atheer-feature-en.webp" alt="Atheer" loading="lazy" /></div>
+            <div class="app-card-meta"><span class="meta-chip"><span class="lang-ar">244 قارئاً</span><span class="lang-en">244 reciters</span></span><span class="meta-chip"><span class="lang-ar">16 لغة</span><span class="lang-en">16 languages</span></span><span class="meta-chip"><span class="lang-ar">أصوات الطبيعة</span><span class="lang-en">Nature sounds</span></span></div>
+            <div class="app-card-foot">
+              <a class="text-link text-link-strong" href="./atheer/">
+                <span><span class="lang-ar">استعراض صفحة التطبيق</span><span class="lang-en">Explore app page</span></span>
+                <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <div class="card-foot-links">
+                <a class="text-link" href="./atheer/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+                <a class="text-link" href="./atheer/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a>
+              </div>
+            </div>
+          </article>
+          </div>
+        </div>
+
+        <div class="wing-block" data-wing="tools">
+          <div class="wing-header">
+            <h3 class="wing-title"><span class="lang-ar">المسار الثاني — الإنتاجية والأدوات والألعاب</span><span class="lang-en">Wing 2 — Utilities & Offline Games</span></h3>
+            <span class="wing-count">04</span>
+          </div>
+          <div class="apps-grid">
+            
+          <article class="app-card reveal" data-category="tools" style="--card-accent:#0f766e;--card-accent-dark:#3ee0cc">
+            <div class="app-card-top">
+              <div class="app-card-id">
+                <img class="app-card-icon" src="./assets/icons/spendly.webp" alt="Spendly" width="56" height="56" loading="lazy" />
+                <div>
+                  <h3 class="app-card-name"><span class="lang-ar">Spendly</span><span class="lang-en">Spendly</span></h3>
+                  <div class="app-card-cat"><span class="swatch-dot" aria-hidden="true"></span><span><span class="lang-ar">أدوات وإنتاجية</span><span class="lang-en">Utilities</span></span></div>
+                </div>
+              </div>
+              <span class="app-card-badge"><span class="lang-ar">محلي 100%</span><span class="lang-en">Offline-first</span></span>
+            </div>
+            <p class="app-card-desc"><span class="lang-ar">تسجيل سريع بحاسبة مدمجة وإدخال نصي ذكي محلياً، ومحافظ متعددة العملات، وميزانيات شهرية، وأهداف ادخار، ونسخ احتياطي مشفر دون ربط بنكي.</span><span class="lang-en">Quick circular logging with built-in calculator, multi-currency wallets, monthly budgets, goals, IOUs, and AES-256 encrypted backups.</span></p>
+            <div class="app-card-media"><img class="lang-ar" src="./assets/media/spendly-feature-ar.webp" alt="Spendly" loading="lazy" /><img class="lang-en" src="./assets/media/spendly-feature-en.webp" alt="Spendly" loading="lazy" /></div>
+            <div class="app-card-meta"><span class="meta-chip"><span class="lang-ar">بدون ربط بنكي</span><span class="lang-en">No bank linking</span></span><span class="meta-chip"><span class="lang-ar">23 لغة</span><span class="lang-en">23 languages</span></span><span class="meta-chip"><span class="lang-ar">تشفير AES-256</span><span class="lang-en">AES-256 backups</span></span></div>
+            <div class="app-card-foot">
+              <a class="text-link text-link-strong" href="./spendly/">
+                <span><span class="lang-ar">استعراض صفحة التطبيق</span><span class="lang-en">Explore app page</span></span>
+                <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <div class="card-foot-links">
+                <a class="text-link" href="./spendly/privacy-policy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+                <a class="text-link" href="./spendly/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="app-card reveal" data-category="tools" style="--card-accent:#1b3b8c;--card-accent-dark:#74b2fb">
+            <div class="app-card-top">
+              <div class="app-card-id">
+                <img class="app-card-icon" src="./assets/icons/snappdf.webp" alt="SnapPDF" width="56" height="56" loading="lazy" />
+                <div>
+                  <h3 class="app-card-name"><span class="lang-ar">SnapPDF</span><span class="lang-en">SnapPDF</span></h3>
+                  <div class="app-card-cat"><span class="swatch-dot" aria-hidden="true"></span><span><span class="lang-ar">أدوات وإنتاجية</span><span class="lang-en">Utilities</span></span></div>
+                </div>
+              </div>
+              <span class="app-card-badge"><span class="lang-ar">معالجة محلية</span><span class="lang-en">On-device PDF</span></span>
+            </div>
+            <p class="app-card-desc"><span class="lang-ar">كشف تلقائي للحواف وتصحيح المنظور مع 4 فلاتر، ووضع بطاقة الهوية على وجهين في صفحة A4، ودمج وضغط وقفل AES-256، وتوقيع إلكتروني وOCR محلي.</span><span class="lang-en">Smart ML Kit edge scanning, two-sided ID Card A4 mode, merge, compress, AES-256 lock, reusable e-signatures, and offline Latin OCR.</span></p>
+            <div class="app-card-media"><img class="lang-ar" src="./assets/media/snappdf-feature-ar.webp" alt="SnapPDF" loading="lazy" /><img class="lang-en" src="./assets/media/snappdf-feature-en.webp" alt="SnapPDF" loading="lazy" /></div>
+            <div class="app-card-meta"><span class="meta-chip"><span class="lang-ar">حتى 50 صفحة</span><span class="lang-en">Up to 50 pages</span></span><span class="meta-chip"><span class="lang-ar">20 لغة</span><span class="lang-en">20 languages</span></span><span class="meta-chip"><span class="lang-ar">توقيع وقفل AES-256</span><span class="lang-en">E-sign & AES-256</span></span></div>
+            <div class="app-card-foot">
+              <a class="text-link text-link-strong" href="./snappdf/">
+                <span><span class="lang-ar">استعراض صفحة التطبيق</span><span class="lang-en">Explore app page</span></span>
+                <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <div class="card-foot-links">
+                <a class="text-link" href="./snappdf/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+                <a class="text-link" href="./snappdf/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="app-card reveal" data-category="games" style="--card-accent:#6366f1;--card-accent-dark:#a5b4fc">
+            <div class="app-card-top">
+              <div class="app-card-id">
+                <img class="app-card-icon" src="./assets/icons/playbox.webp" alt="PlayBox" width="56" height="56" loading="lazy" />
+                <div>
+                  <h3 class="app-card-name"><span class="lang-ar">PlayBox</span><span class="lang-en">PlayBox</span></h3>
+                  <div class="app-card-cat"><span class="swatch-dot" aria-hidden="true"></span><span><span class="lang-ar">ألعاب دون إنترنت</span><span class="lang-en">Offline Games</span></span></div>
+                </div>
+              </div>
+              <span class="app-card-badge"><span class="lang-ar">دون إنترنت</span><span class="lang-en">No Wi-Fi</span></span>
+            </div>
+            <p class="app-card-desc"><span class="lang-ar">ترتيب المياه، ومكعبات 8×8، و2048، وسودوكو مع مدرب منطقي، وكونكت 4، والثعبان مع تحدي الثلاثي اليومي و5 سمات ألوان ودعم عمى الألوان.</span><span class="lang-en">Water Sort, Block Puzzle 8×8, 2048, Sudoku with Logic Coach, Connect 4, and Snake — plus offline Daily Trio challenges and 5 palettes.</span></p>
+            <div class="app-card-media"><img class="lang-ar" src="./assets/media/playbox-feature-ar.webp" alt="PlayBox" loading="lazy" /><img class="lang-en" src="./assets/media/playbox-feature-en.webp" alt="PlayBox" loading="lazy" /></div>
+            <div class="app-card-meta"><span class="meta-chip"><span class="lang-ar">6 ألعاب</span><span class="lang-en">6 games</span></span><span class="meta-chip"><span class="lang-ar">22 لغة</span><span class="lang-en">22 languages</span></span><span class="meta-chip"><span class="lang-ar">التحدي اليومي</span><span class="lang-en">Daily Trio</span></span></div>
+            <div class="app-card-foot">
+              <a class="text-link text-link-strong" href="./playbox/">
+                <span><span class="lang-ar">استعراض صفحة التطبيق</span><span class="lang-en">Explore app page</span></span>
+                <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <div class="card-foot-links">
+                <a class="text-link" href="./playbox/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+                <a class="text-link" href="./playbox/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a>
+              </div>
+            </div>
+          </article>
+          <article class="app-card reveal" data-category="tools" style="--card-accent:#00d4b8;--card-accent-dark:#1be0c6">
+            <div class="app-card-top">
+              <div class="app-card-id">
+                <img class="app-card-icon" src="./assets/icons/snapsave.webp" alt="SnapSave" width="56" height="56" loading="lazy" />
+                <div>
+                  <h3 class="app-card-name"><span class="lang-ar">SnapSave</span><span class="lang-en">SnapSave</span></h3>
+                  <div class="app-card-cat"><span class="swatch-dot" aria-hidden="true"></span><span><span class="lang-ar">أدوات وإنتاجية</span><span class="lang-en">Utilities</span></span></div>
+                </div>
+              </div>
+              <span class="app-card-badge"><span class="lang-ar">إصدارات مباشرة</span><span class="lang-en">Direct APK</span></span>
+            </div>
+            <p class="app-card-desc"><span class="lang-ar">قائمة تنزيلات مباشرة تعرض كل مرحلة بالتفصيل، ومكتبة ملفات مقسمة، ومشغل فيديو وصوت بالخلفية، ومحدّث محرك مدمج مع دعم العربية والإنجليزية.</span><span class="lang-en">Live phase download queue, organized My Files library, internal video & background audio players, and an in-app engine updater.</span></p>
+            <div class="app-card-media is-contain"><img src="./assets/media/snapsave-emblem.webp" alt="SnapSave feature preview" loading="lazy" /></div>
+            <div class="app-card-meta"><span class="meta-chip"><span class="lang-ar">الإصدار 1.0.2</span><span class="lang-en">Version 1.0.2</span></span><span class="meta-chip"><span class="lang-ar">عربي وإنجليزي</span><span class="lang-en">Arabic & English</span></span><span class="meta-chip"><span class="lang-ar">وضع OLED داكن</span><span class="lang-en">OLED Dark UI</span></span></div>
+            <div class="app-card-foot">
+              <a class="text-link text-link-strong" href="./snapsave/">
+                <span><span class="lang-ar">استعراض صفحة التطبيق</span><span class="lang-en">Explore app page</span></span>
+                <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <div class="card-foot-links">
+                <a class="text-link" href="https://ahmedelsersyx10.github.io/snapsave-releases/"><span class="lang-ar">الإصدارات</span><span class="lang-en">Releases</span></a>
+                <a class="text-link" href="./snapsave/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a>
+              </div>
+            </div>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="principles" class="section section-bordered">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">معايير البناء</span><span class="lang-en">How we build</span></div>
+            <h2 class="section-title"><span class="lang-ar">ثلاثة مبادئ تحكم كل تطبيق نصدره</span><span class="lang-en">Three principles behind every release</span></h2>
+          </div>
+        </div>
+        <div class="principles-grid">
+          <div class="principle-card reveal">
+            <div class="principle-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2l20 20"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M5 12.86a10 10 0 0 1 5.17-2.69"/><path d="M19 12.86a10 10 0 0 0-2.01-1.52"/><path d="M12 20h.01"/></svg></div>
+            <h3><span class="lang-ar">يعمل دون اتصال أولاً</span><span class="lang-en">Offline-first architecture</span></h3>
+            <p><span class="lang-ar">بياناتك الأساسية ومستنداتك وملاحظاتك ومراحل ألعابك محفوظة محلياً لتعمل بسلاسة في أي مكان دون انتظار خادم.</span><span class="lang-en">Your notes, documents, Quran text, ledgers, and saves stay locally on your device so apps remain fast everywhere.</span></p>
+          </div>
+          <div class="principle-card reveal">
+            <div class="principle-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3><span class="lang-ar">خصوصية شفافة دون مفاجآت</span><span class="lang-en">Transparent privacy & billing</span></h3>
+            <p><span class="lang-ar">التطبيقات القرآنية خالية من الإعلانات، وتلتزم بقية الأدوات بإفصاح دقيق عن الأذونات والإعلانات المحدودة وروابط سياسات واضحة.</span><span class="lang-en">Quran apps carry zero ads. Utilities disclose every permission, SDK, and optional subscription plainly on their legal pages.</span></p>
+          </div>
+          <div class="principle-card reveal">
+            <div class="principle-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg></div>
+            <h3><span class="lang-ar">عربية أصيلة وتعدد لغات حقيقي</span><span class="lang-en">Native RTL & global reach</span></h3>
+            <p><span class="lang-ar">واجهات مبنية منذ اليوم الأول لدعم العربية والإنجليزية وحتى 23 لغة بمحاذاة واتجاهات صحيحة وأرقام متناسقة.</span><span class="lang-en">Interfaces are engineered from day one for natural Arabic RTL, English LTR, and up to 23 localized languages.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="directory" class="section section-bordered">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">الدليل الموحد</span><span class="lang-en">Compliance directory</span></div>
+            <h2 class="section-title"><span class="lang-ar">روابط التطبيقات والخصوصية والشروط</span><span class="lang-en">App pages, privacy policies, and terms</span></h2>
+            <p class="section-desc"><span class="lang-ar">فهرس مباشر يجمع كل معرف حزمة وصفحة تطبيق ووثائقه القانونية في رابط واحد موثوق.</span><span class="lang-en">A unified reference mapping each package ID to its product page, privacy policy, and terms of use.</span></p>
+          </div>
+        </div>
+        <div class="table-wrap reveal">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th><span class="lang-ar">التطبيق</span><span class="lang-en">App</span></th>
+                <th><span class="lang-ar">معرف الحزمة</span><span class="lang-en">Package ID</span></th>
+                <th><span class="lang-ar">اللغات</span><span class="lang-en">Locales</span></th>
+                <th><span class="lang-ar">الروابط المباشرة</span><span class="lang-en">Links</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><a class="table-app-cell" href="./ayaat/"><img src="./assets/icons/ayaat.webp" alt="" width="28" height="28" loading="lazy" /><span><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></span></a></td><td><code class="mono" style="font-size:0.8rem;">com.quran.ayaatquranmajeed</code></td><td class="num"><span class="lang-ar">17 لغة</span><span class="lang-en">17</span></td><td><div class="table-links"><a href="./ayaat/"><span class="lang-ar">الصفحة</span><span class="lang-en">Page</span></a><a href="./ayaat/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a><a href="./ayaat/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a></div></td></tr><tr><td><a class="table-app-cell" href="./ghaith/"><img src="./assets/icons/ghaith.webp" alt="" width="28" height="28" loading="lazy" /><span><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></span></a></td><td><code class="mono" style="font-size:0.8rem;">com.ghaith.muslim.app</code></td><td class="num"><span class="lang-ar">15 لغة</span><span class="lang-en">15</span></td><td><div class="table-links"><a href="./ghaith/"><span class="lang-ar">الصفحة</span><span class="lang-en">Page</span></a><a href="./ghaith/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a><a href="./ghaith/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a></div></td></tr><tr><td><a class="table-app-cell" href="./itqan/"><img src="./assets/icons/itqan.webp" alt="" width="28" height="28" loading="lazy" /><span><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></span></a></td><td><code class="mono" style="font-size:0.8rem;">com.devahmedelsersy.itqan_quran</code></td><td class="num"><span class="lang-ar">14 لغة</span><span class="lang-en">14</span></td><td><div class="table-links"><a href="./itqan/"><span class="lang-ar">الصفحة</span><span class="lang-en">Page</span></a><a href="./itqan/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a><a href="./itqan/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a></div></td></tr><tr><td><a class="table-app-cell" href="./atheer/"><img src="./assets/icons/atheer.webp" alt="" width="28" height="28" loading="lazy" /><span><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></span></a></td><td><code class="mono" style="font-size:0.8rem;">com.quranyfy.app</code></td><td class="num"><span class="lang-ar">16 لغة</span><span class="lang-en">16</span></td><td><div class="table-links"><a href="./atheer/"><span class="lang-ar">الصفحة</span><span class="lang-en">Page</span></a><a href="./atheer/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a><a href="./atheer/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a></div></td></tr><tr><td><a class="table-app-cell" href="./spendly/"><img src="./assets/icons/spendly.webp" alt="" width="28" height="28" loading="lazy" /><span><span class="lang-ar">Spendly</span><span class="lang-en">Spendly</span></span></a></td><td><code class="mono" style="font-size:0.8rem;">com.devahmedelsersy.spendly_budget</code></td><td class="num"><span class="lang-ar">23 لغة</span><span class="lang-en">23</span></td><td><div class="table-links"><a href="./spendly/"><span class="lang-ar">الصفحة</span><span class="lang-en">Page</span></a><a href="./spendly/privacy-policy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a><a href="./spendly/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a></div></td></tr><tr><td><a class="table-app-cell" href="./snappdf/"><img src="./assets/icons/snappdf.webp" alt="" width="28" height="28" loading="lazy" /><span><span class="lang-ar">SnapPDF</span><span class="lang-en">SnapPDF</span></span></a></td><td><code class="mono" style="font-size:0.8rem;">com.devahmedelsersy.snappdf</code></td><td class="num"><span class="lang-ar">20 لغة</span><span class="lang-en">20</span></td><td><div class="table-links"><a href="./snappdf/"><span class="lang-ar">الصفحة</span><span class="lang-en">Page</span></a><a href="./snappdf/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a><a href="./snappdf/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a></div></td></tr><tr><td><a class="table-app-cell" href="./snapsave/"><img src="./assets/icons/snapsave.webp" alt="" width="28" height="28" loading="lazy" /><span><span class="lang-ar">SnapSave</span><span class="lang-en">SnapSave</span></span></a></td><td><code class="mono" style="font-size:0.8rem;">com.devahmedelsersy.snap_save</code></td><td class="num"><span class="lang-ar">2 لغة</span><span class="lang-en">2</span></td><td><div class="table-links"><a href="./snapsave/"><span class="lang-ar">الصفحة</span><span class="lang-en">Page</span></a><a href="./snapsave/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a><a href="./snapsave/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a></div></td></tr><tr><td><a class="table-app-cell" href="./playbox/"><img src="./assets/icons/playbox.webp" alt="" width="28" height="28" loading="lazy" /><span><span class="lang-ar">PlayBox</span><span class="lang-en">PlayBox</span></span></a></td><td><code class="mono" style="font-size:0.8rem;">com.playbox.offlinegames</code></td><td class="num"><span class="lang-ar">22 لغة</span><span class="lang-en">22</span></td><td><div class="table-links"><a href="./playbox/"><span class="lang-ar">الصفحة</span><span class="lang-en">Page</span></a><a href="./playbox/privacy.html"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a><a href="./playbox/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="">
+            <svg class="brand-logo-svg" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="currentColor"/><path d="M16 7.5 23.5 16 16 24.5 8.5 16Z" fill="none" stroke="var(--bg)" stroke-width="2"/><circle cx="16" cy="16" r="2.2" fill="var(--bg)"/></svg>
+            <span><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+          </a>
+          <p><span class="lang-ar">مجموعة تطبيقات هادئة وموثوقة، مصممة لتعمل بسلاسة دون اتصال وتحترم خصوصية المستخدم.</span><span class="lang-en">Quiet, dependable mobile apps designed to work offline-first and respect user privacy.</span></p>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الإسلامية والقرآنية</span><span class="lang-en">Islamic & Quran</span></h4>
+          <ul>
+            <li><a href="ayaat/"><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></a></li>
+            <li><a href="ghaith/"><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></a></li>
+            <li><a href="itqan/"><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></a></li>
+            <li><a href="atheer/"><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الأدوات والألعاب</span><span class="lang-en">Utilities & Games</span></h4>
+          <ul>
+            <li><a href="spendly/">Spendly</a></li>
+            <li><a href="snappdf/">SnapPDF</a></li>
+            <li><a href="snapsave/">SnapSave</a></li>
+            <li><a href="playbox/">PlayBox</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">التواصل والشفافية</span><span class="lang-en">Contact & Trust</span></h4>
+          <ul>
+            <li><a href="mailto:alatharx10@gmail.com" class="mono">alatharx10@gmail.com</a></li>
+            <li><a href="https://ahmedelsersyx10.github.io/snapsave-releases/"><span class="lang-ar">إصدارات SnapSave</span><span class="lang-en">SnapSave Releases</span></a></li>
+            <li><a href="app-ads.txt" class="mono">app-ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span><span class="lang-ar">© 2026 الأثر. جميع الحقوق محفوظة.</span><span class="lang-en">© 2026 Al-Athar. All rights reserved.</span></span>
+        <span class="mono">ahmedelsersyx10.github.io</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/site.js" defer></script>
 </body>
 </html>

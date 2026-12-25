@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark" data-app="snapsave">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnapSave — أداة تحميل الفيديو والصوت وإدارة الملفات بتصميم داكن سريع</title>
+  <meta name="description" content="قائمة تنزيلات مباشرة تعرض كل مرحلة بالتفصيل، ومكتبة ملفات مقسمة، ومشغل فيديو وصوت بالخلفية، ومحدّث محرك مدمج مع دعم العربية والإنجليزية." />
+  <link rel="canonical" href="https://ahmedelsersyx10.github.io/snapsave/" />
+  <meta property="og:title" content="SnapSave — Fast video and audio downloader with built-in players" />
+  <meta property="og:description" content="Live phase download queue, organized My Files library, internal video &amp; background audio players, and an in-app engine updater." />
+  <meta property="og:image" content="https://ahmedelsersyx10.github.io/assets/icons/snapsave.webp" />
+  <meta name="theme-color" content="#f7f4ee" />
+  <link rel="icon" href="../assets/icons/snapsave.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../assets/css/core.css" />
+  <link rel="stylesheet" href="../assets/css/app-pages.css" />
+  <script>
+  (function(){
+    var d=document.documentElement;
+    var q=new URLSearchParams(location.search).get('lang');
+    var l=q==='en'||q==='ar'?q:(function(){try{return localStorage.getItem('alathar_lang')}catch(e){return null}})();
+    if(l!=='en'&&l!=='ar'){l='ar';}
+    d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    var t=null;try{t=localStorage.getItem('alathar_theme')}catch(e){}
+    if(t!=='dark'&&t!=='light'){t='dark';}
+    d.setAttribute('data-theme',t);
+  })();
+  </script>
+</head>
+<body data-title-ar="SnapSave — أداة تحميل الفيديو والصوت وإدارة الملفات بتصميم داكن سريع" data-title-en="SnapSave — Fast video and audio downloader with built-in players">
+  <a class="skip-link" href="#main"><span class="lang-ar">تخطي إلى المحتوى</span><span class="lang-en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="container header-inner">
+      
+        <a class="brand-mark" href="../snapsave/">
+          <img class="brand-icon-img" src="../assets/icons/snapsave.webp" alt="SnapSave" width="28" height="28" />
+          <span><span class="lang-ar">SnapSave</span><span class="lang-en">SnapSave</span></span>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-sub"><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+        </a>
+      
+            <nav class="nav-links" aria-label="App">
+              <a class="nav-link" href="../"><span class="lang-ar">كل التطبيقات</span><span class="lang-en">All Apps</span></a>
+              <a class="nav-link" href="#features"><span class="lang-ar">المميزات</span><span class="lang-en">Features</span></a>
+              <a class="nav-link" href="#privacy"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+              <a class="nav-link" href="../snapsave/privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            </nav>
+      <div class="nav-actions">
+        <button class="ctrl-btn ctrl-btn-icon" type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <span data-icon-moon><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          <span data-icon-sun style="display:none"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.93 7.07 1.41-1.41m11.32-11.32 1.41-1.41"/></svg></span>
+        </button>
+        <button class="ctrl-btn" type="button" data-lang-toggle aria-label="Switch language to English">EN</button>
+        <button class="ctrl-btn ctrl-btn-icon menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Menu">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" data-mobile-drawer>
+      
+            <a href="../"><span class="lang-ar">العودة إلى الأثر</span><span class="lang-en">Back to Al-Athar</span></a>
+            <a href="#features"><span class="lang-ar">المميزات</span><span class="lang-en">Features</span></a>
+            <a href="#privacy"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+            <a href="../snapsave/privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            <a href="../snapsave/terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="app-hero">
+      <div class="container">
+        <a class="app-breadcrumb" href="../">
+          <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          <span><span class="lang-ar">العودة إلى تطبيقات الأثر</span><span class="lang-en">Back to Al-Athar apps</span></span>
+        </a>
+        <div class="app-hero-grid">
+          <div>
+            <div class="app-identity">
+              <img class="app-hero-icon" src="../assets/icons/snapsave.webp" alt="SnapSave icon" width="68" height="68" />
+              <div>
+                <div class="app-hero-kicker"><span class="lang-ar">SnapSave</span><span class="lang-en">SnapSave</span> · <span class="lang-ar">إصدارات مباشرة</span><span class="lang-en">Direct APK</span></div>
+                <div class="app-hero-meta mono">com.devahmedelsersy.snap_save · v1.0.2</div>
+              </div>
+            </div>
+            <h1 class="app-hero-title"><span class="lang-ar">نزّل الفيديو والصوت وتابعهما بمشغل مدمج وواجهة هادئة</span><span class="lang-en">Download, organize, and play media with real-time precision</span></h1>
+            <p class="app-hero-sub"><span class="lang-ar">قائمة تنزيلات مباشرة تعرض كل مرحلة بالتفصيل، ومكتبة ملفات مقسمة، ومشغل فيديو وصوت بالخلفية، ومحدّث محرك مدمج مع دعم العربية والإنجليزية.</span><span class="lang-en">Live phase download queue, organized My Files library, internal video & background audio players, and an in-app engine updater.</span></p>
+            <div class="app-hero-actions">
+              <a class="btn btn-primary" href="https://ahmedelsersyx10.github.io/snapsave-releases/" target="_blank" rel="noopener">
+                <span class="lang-ar">الذهاب إلى صفحة الإصدارات</span><span class="lang-en">Open Releases Page</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="btn btn-secondary" href="mailto:alatharx10@gmail.com"><span class="lang-ar">تواصل للدعم</span><span class="lang-en">Contact Support</span></a>
+            </div>
+            <div class="app-trust-row"><span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg> <span class="lang-ar">تنزيل ومراقبة مراحل التحويل</span><span class="lang-en">Live phase tracking</span></span><span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg> <span class="lang-ar">مشغل فيديو وصوت مدمج</span><span class="lang-en">Built-in media players</span></span><span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg> <span class="lang-ar">تحديث المحرك من الإعدادات</span><span class="lang-en">Built-in engine updater</span></span></div>
+          </div>
+          <div>
+            
+      <div class="hero-showcase">
+        <div class="emblem-banner">
+          <img src="../assets/media/snapsave-emblem.webp" alt="SnapSave official emblem" />
+        </div>
+        
+      <div class="preview-shell">
+        <div class="preview-topbar">
+          <span><span class="lang-ar">معاينة قائمة التنزيلات</span><span class="lang-en">Download queue preview</span></span>
+          <span class="preview-tag">v1.0.2</span>
+        </div>
+        <div class="queue-list">
+          <div class="queue-item">
+            <div class="queue-head">
+              <span class="queue-title"><span class="lang-ar">محاضرة هندسة البرمجيات — 1080p</span><span class="lang-en">Engineering Lecture — 1080p</span></span>
+              <span class="queue-phase">merging</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:78%"></div></div>
+            <div class="queue-meta"><span>142 / 182 MB</span><span>78% · ETA 00:09</span></div>
+          </div>
+          <div class="queue-item">
+            <div class="queue-head">
+              <span class="queue-title"><span class="lang-ar">حلقة بودكاست صوتية — MP3</span><span class="lang-en">Audio Podcast Episode — MP3</span></span>
+              <span class="queue-phase">converting_mp3</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:54%"></div></div>
+            <div class="queue-meta"><span>24.6 / 45.2 MB</span><span>54% · Background</span></div>
+          </div>
+          <div class="queue-item">
+            <div class="queue-head">
+              <span class="queue-title"><span class="lang-ar">وثائقي قصير — 720p</span><span class="lang-en">Short Documentary — 720p</span></span>
+              <span class="queue-phase" style="color:var(--positive);">completed</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:100%;background:var(--positive);"></div></div>
+            <div class="queue-meta"><span>68.4 MB</span><span>Saved to My Files</span></div>
+          </div>
+        </div>
+      </div>
+      </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <section id="features" class="section section-bordered">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">القدرات الأساسية</span><span class="lang-en">Core capabilities</span></div>
+            <h2 class="section-title"><span class="lang-ar">مصمم بعناية لتجربة يومية واضحة</span><span class="lang-en">Built for focused, everyday use</span></h2>
+          </div>
+        </div>
+        
+        <div class="features-grid">
+          <div class="feature-card span-2 reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg></div><h3><span class="lang-ar">قائمة تنزيل دقيقة بمراحل واضحة</span><span class="lang-en">Live multi-stage download queue</span></h3><p><span class="lang-ar">متابعة فورية للنسبة المئوية والسرعة والوقت المتبقي والمرحلة الحالية (تنزيل، دمج، تحويل إلى MP3، حفظ) مع أزرار الإيقاف وإعادة المحاولة.</span><span class="lang-en">Real-time progress, speed, ETA, and explicit phase status (downloading, merging, converting to MP3, saving) with cancel and retry.</span></p></div><div class="feature-card reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></div><h3><span class="lang-ar">مكتبة ملفاتي المنظمة</span><span class="lang-en">Organized My Files library</span></h3><p><span class="lang-ar">ثلاثة تبويبات واضحة: النشطة، والفيديو، والصوت، مع المشاركة السريعة أو الفتح بتطبيق خارجي أو الحذف الآمن من الجهاز وقاعدة البيانات.</span><span class="lang-en">Clean Active, Videos, and Audio tabs with instant sharing, external open, and safe dual deletion from device and database.</span></p></div><div class="feature-card reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg></div><h3><span class="lang-ar">مشغل فيديو وصوت بالخلفية</span><span class="lang-en">Internal video & audio players</span></h3><p><span class="lang-ar">مشغل فيديو مدمج مع ملء الشاشة والتحكم في السرعة، ومشغل صوتي يعمل في الخلفية مع شريط مصغر وتحكم من شاشة القفل.</span><span class="lang-en">Fullscreen video player with playback speed controls, plus background audio playback with mini-player and lock-screen controls.</span></p></div><div class="feature-card reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></div><h3><span class="lang-ar">محدّث محرك yt-dlp مدمج</span><span class="lang-en">Built-in engine updater</span></h3><p><span class="lang-ar">إمكانية تحديث المحرك مباشرة من الإعدادات مع خيار القناة المستقرة أو التجريبية وتنبيه تلقائي عند فشل الاستخراج.</span><span class="lang-en">On-demand updater from Settings supporting Stable and Nightly channels, with clear guidance when extraction needs an update.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section-sm">
+      <div class="container">
+        <div class="pledge-band reveal">
+          <div>
+            <div class="section-kicker"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg> <span class="lang-ar">الخصوصية والأمان</span><span class="lang-en">Privacy & trust</span></div>
+            <h2 class="section-title"><span class="lang-ar">استخدام مسؤول وخصوصية واضحة</span><span class="lang-en">Local library and responsible use</span></h2>
+            <p class="section-desc"><span class="lang-ar">تُحفظ ملفاتك وسجل التنزيلات محلياً داخل جهازك دون حسابات أو خوادم خاصة، ويلزم احترام حقوق الملكية الفكرية عند استخدام الأداة.</span><span class="lang-en">Your downloads and history live strictly on your device with no accounts. Users remain responsible for respecting source copyright terms.</span></p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;">
+              <a class="btn btn-secondary btn-sm" href="./privacy.html"><span class="lang-ar">قراءة سياسة الخصوصية الكاملة</span><span class="lang-en">Read full Privacy Policy</span></a>
+              <a class="btn btn-quiet btn-sm" href="./terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+            </div>
+          </div>
+          <ul class="pledge-list"><li><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><span><span class="lang-ar">لا يتطلب إنشاء حساب أو تسجيل دخول.</span><span class="lang-en">No account registration or login required.</span></span></li><li><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><span><span class="lang-ar">سجل التنزيلات محفوظ محلياً داخل قاعدة بيانات الجهاز.</span><span class="lang-en">Download queue and history stay local in SQLite.</span></span></li><li><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><span><span class="lang-ar">جميع الإصدارات الرسمية تُنشر مباشرة عبر صفحة إصدارات SnapSave.</span><span class="lang-en">Official builds are distributed via the SnapSave Releases page.</span></span></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="specs-grid reveal">
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">معرف الحزمة</span><span class="lang-en">Package ID</span></div>
+            <div class="spec-val mono">com.devahmedelsersy.snap_save</div>
+          </div>
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">الإصدار الحالي</span><span class="lang-en">Current version</span></div>
+            <div class="spec-val mono">v1.0.2</div>
+          </div>
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">اللغات المدعومة</span><span class="lang-en">Supported languages</span></div>
+            <div class="spec-val num"><span class="lang-ar">2 لغة</span><span class="lang-en">2 languages</span></div>
+          </div>
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">البريد الرسمي للدعم</span><span class="lang-en">Official support</span></div>
+            <div class="spec-val"><a class="mono" href="mailto:alatharx10@gmail.com">alatharx10@gmail.com</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-bordered">
+      <div class="container-narrow">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">إجابات سريعة</span><span class="lang-en">FAQ</span></div>
+            <h2 class="section-title"><span class="lang-ar">الأسئلة الشائعة</span><span class="lang-en">Frequently asked questions</span></h2>
+          </div>
+        </div>
+        <div class="faq-list"><details class="faq-item reveal"><summary><span><span class="lang-ar">من أين أحصل على أحدث نسخة من SnapSave؟</span><span class="lang-en">Where do I download the latest SnapSave release?</span></span><svg class="icon icon-sm faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="faq-body"><span class="lang-ar">يمكنك تحميل أحدث إصدار مباشرة عبر زر صفحة الإصدارات الرسمية أعلاه (snapsave-releases).</span><span class="lang-en">Use the Releases button above to visit the official SnapSave Releases portal.</span></div></details><details class="faq-item reveal"><summary><span><span class="lang-ar">هل يعمل مشغل الصوت بالخلفية؟</span><span class="lang-en">Does audio play in the background?</span></span><svg class="icon icon-sm faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="faq-body"><span class="lang-ar">نعم، يدعم التطبيق التشغيل في الخلفية مع تحكم كامل من الإشعار وشاشة القفل.</span><span class="lang-en">Yes. Background audio playback includes notification and lock-screen media controls.</span></div></details><details class="faq-item reveal"><summary><span><span class="lang-ar">لماذا قد يفشل رابط معين أحياناً؟</span><span class="lang-en">Why might a link fail to extract?</span></span><svg class="icon icon-sm faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="faq-body"><span class="lang-ar">تغير بعض المنصات هيكلها دورياً. يمكنك تحديث المحرك مباشرة من شاشة الإعدادات داخل التطبيق والمحاولة مجدداً.</span><span class="lang-en">Source platforms change regularly. Run the engine updater in Settings and retry the download.</span></div></details></div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2><span class="lang-ar">ابدأ مع SnapSave اليوم</span><span class="lang-en">Start with SnapSave today</span></h2>
+            <p><span class="lang-ar">أداة تحميل الفيديو والصوت وإدارة الملفات بتصميم داكن سريع</span><span class="lang-en">Fast video and audio downloader with built-in players</span></p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://ahmedelsersyx10.github.io/snapsave-releases/" target="_blank" rel="noopener">
+              <span class="lang-ar">الذهاب إلى صفحة الإصدارات</span><span class="lang-en">Open Releases Page</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="../"><span class="lang-ar">استعراض بقية التطبيقات</span><span class="lang-en">Explore other apps</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm section-bordered">
+      <div class="container">
+        <div class="wing-header" style="margin-bottom:20px;">
+          <h3 class="wing-title"><span class="lang-ar">تطبيقات أخرى من الأثر</span><span class="lang-en">More from Al-Athar</span></h3>
+          <a class="text-link" href="../"><span class="lang-ar">عرض الكل</span><span class="lang-en">View all</span> <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        </div>
+        <div class="sibling-grid"><a class="sibling-card" href="../ayaat/"><img src="../assets/icons/ayaat.webp" alt="Ayaat" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></strong><span><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span></div></a><a class="sibling-card" href="../ghaith/"><img src="../assets/icons/ghaith.webp" alt="Ghaith Muslim" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></strong><span><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span></div></a><a class="sibling-card" href="../itqan/"><img src="../assets/icons/itqan.webp" alt="Itqan" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></strong><span><span class="lang-ar">مجاني دون إنترنت</span><span class="lang-en">100% Offline</span></span></div></a><a class="sibling-card" href="../atheer/"><img src="../assets/icons/atheer.webp" alt="Atheer" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></strong><span><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span></div></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="../">
+            <svg class="brand-logo-svg" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="currentColor"/><path d="M16 7.5 23.5 16 16 24.5 8.5 16Z" fill="none" stroke="var(--bg)" stroke-width="2"/><circle cx="16" cy="16" r="2.2" fill="var(--bg)"/></svg>
+            <span><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+          </a>
+          <p><span class="lang-ar">مجموعة تطبيقات هادئة وموثوقة، مصممة لتعمل بسلاسة دون اتصال وتحترم خصوصية المستخدم.</span><span class="lang-en">Quiet, dependable mobile apps designed to work offline-first and respect user privacy.</span></p>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الإسلامية والقرآنية</span><span class="lang-en">Islamic & Quran</span></h4>
+          <ul>
+            <li><a href="../ayaat/"><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></a></li>
+            <li><a href="../ghaith/"><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></a></li>
+            <li><a href="../itqan/"><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></a></li>
+            <li><a href="../atheer/"><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الأدوات والألعاب</span><span class="lang-en">Utilities & Games</span></h4>
+          <ul>
+            <li><a href="../spendly/">Spendly</a></li>
+            <li><a href="../snappdf/">SnapPDF</a></li>
+            <li><a href="../snapsave/">SnapSave</a></li>
+            <li><a href="../playbox/">PlayBox</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">التواصل والشفافية</span><span class="lang-en">Contact & Trust</span></h4>
+          <ul>
+            <li><a href="mailto:alatharx10@gmail.com" class="mono">alatharx10@gmail.com</a></li>
+            <li><a href="https://ahmedelsersyx10.github.io/snapsave-releases/"><span class="lang-ar">إصدارات SnapSave</span><span class="lang-en">SnapSave Releases</span></a></li>
+            <li><a href="../app-ads.txt" class="mono">app-ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span><span class="lang-ar">© 2026 الأثر. جميع الحقوق محفوظة.</span><span class="lang-en">© 2026 Al-Athar. All rights reserved.</span></span>
+        <span class="mono">ahmedelsersyx10.github.io</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>
