@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light" data-app="focusloop">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusLoop — مؤقت بومودورو وتتبع العادات ومازج الأصوات دون اتصال</title>
+  <meta name="description" content="مؤقت بومودورو دقيق، تتبع المهام والعادات اليومية، مازج أصوات محيطة ثنائي المسار، وخريطة تركيز حرارية مع عمل كامل دون اتصال." />
+  <link rel="canonical" href="https://ahmedelsersyx10.github.io/focusloop/" />
+  <meta property="og:title" content="FocusLoop — Offline-first Pomodoro Timer, Habit Tracker &amp; Ambient Mixer" />
+  <meta property="og:description" content="Timestamp-anchored Pomodoro timer, daily habits &amp; projects, dual-track ambient sound mixer, and streak heatmap — designed for calm, distraction-free focus." />
+  <meta property="og:image" content="https://ahmedelsersyx10.github.io/assets/icons/focusloop.webp" />
+  <meta name="theme-color" content="#f8fafc" />
+  <link rel="icon" href="../assets/icons/focusloop.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../assets/css/core.css" />
+  <link rel="stylesheet" href="../assets/css/app-pages.css" />
+  <script>
+  (function(){
+    var d=document.documentElement;
+    var q=new URLSearchParams(location.search).get('lang');
+    var l=q==='en'||q==='ar'?q:(function(){try{return localStorage.getItem('alathar_lang')}catch(e){return null}})();
+    if(l!=='en'&&l!=='ar'){l='ar';}
+    d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    var t=null;try{t=localStorage.getItem('alathar_theme')}catch(e){}
+    if(t!=='dark'&&t!=='light'){t='light';}
+    d.setAttribute('data-theme',t);
+  })();
+  </script>
+</head>
+<body data-title-ar="FocusLoop — مؤقت بومودورو وتتبع العادات ومازج الأصوات دون اتصال" data-title-en="FocusLoop — Offline-first Pomodoro Timer, Habit Tracker &amp; Ambient Mixer">
+  <a class="skip-link" href="#main"><span class="lang-ar">تخطي إلى المحتوى</span><span class="lang-en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="../focusloop/">
+        <img class="brand-icon-img" src="../assets/icons/focusloop.webp" alt="FocusLoop" width="28" height="28" />
+        <span><span class="lang-ar">FocusLoop</span><span class="lang-en">FocusLoop</span></span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub"><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Legal">
+        <a class="nav-link" href="../focusloop/"><span class="lang-ar">صفحة التطبيق</span><span class="lang-en">App Page</span></a>
+        <a class="nav-link" href="../focusloop/privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+        <a class="nav-link" href="../focusloop/terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+        <a class="nav-link" href="../"><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></a>
+      </nav>
+      <div class="nav-actions">
+        <button class="ctrl-btn ctrl-btn-icon" type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <span data-icon-moon><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          <span data-icon-sun style="display:none"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.93 7.07 1.41-1.41m11.32-11.32 1.41-1.41"/></svg></span>
+        </button>
+        <button class="ctrl-btn" type="button" data-lang-toggle aria-label="Switch language to English">EN</button>
+        <button class="ctrl-btn ctrl-btn-icon menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Menu">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" data-mobile-drawer>
+      <a href="../focusloop/"><span class="lang-ar">صفحة التطبيق</span><span class="lang-en">App Page</span></a>
+      <a href="../focusloop/privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+      <a href="../focusloop/terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+      <a href="../"><span class="lang-ar">كل تطبيقات الأثر</span><span class="lang-en">All Al-Athar Apps</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="app-hero">
+      <div class="container">
+        <a class="app-breadcrumb" href="../">
+          <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          <span><span class="lang-ar">العودة إلى تطبيقات الأثر</span><span class="lang-en">Back to Al-Athar apps</span></span>
+        </a>
+        <div class="app-hero-grid">
+          <div>
+            <div class="app-identity">
+              <img class="app-hero-icon" src="../assets/icons/focusloop.webp" alt="FocusLoop icon" width="68" height="68" />
+              <div>
+                <div class="app-hero-kicker"><span class="lang-ar">FocusLoop</span><span class="lang-en">FocusLoop</span> · <span class="lang-ar">تركيز وعادات</span><span class="lang-en">Focus &amp; Habits</span></div>
+                <div class="app-hero-meta mono">com.devahmedelsersy.focusloop · v1.0.0</div>
+              </div>
+            </div>
+            <h1 class="app-hero-title"><span class="lang-ar">ركّز بهدوء، ابنِ عاداتك اليومية، وتابع تقدمك بلا تشتيت</span><span class="lang-en">Focus deeply, build daily habits, and track streaks without distraction</span></h1>
+            <p class="app-hero-sub"><span class="lang-ar">مؤقت بومودورو موثوق يعمل حتى بعد إغلاق التطبيق، مهام ومشاريع وعادات متكررة، مازج صوتي ثنائي المسار بـ 8 أصوات محيطة، وإحصائيات وخريطة حرارية — دون حساب ودون اتصال.</span><span class="lang-en">Timestamp-anchored Pomodoro timer, projects &amp; recurring daily habits, dual-track ambient sound mixer with 8 soundscapes, and focus heatmap — offline-first with zero account required.</span></p>
+            <div class="app-hero-actions">
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.devahmedelsersy.focusloop" target="_blank" rel="noopener">
+                <span class="lang-ar">عرض على Google Play</span><span class="lang-en">View on Google Play</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="btn btn-secondary" href="./privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section section-bordered">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">المزايا الأساسية</span><span class="lang-en">Core capabilities</span></div>
+            <h2 class="section-title"><span class="lang-ar">كل ما تحتاجه لجلسة تركيز متقنة</span><span class="lang-en">Everything you need for calm deep work</span></h2>
+          </div>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card reveal"><h3><span class="lang-ar">مؤقت بومودورو موثوق مع وضع التركيز</span><span class="lang-en">Resilient Pomodoro &amp; Soft Focus</span></h3><p><span class="lang-ar">عدّاد مرتبط بالوقت الفعلي مع إشعار عد تنازلي مباشر، ووضع قلب الهاتف للتركيز والقفل الناعم، و6 مظاهر خلفية هادئة.</span><span class="lang-en">Timestamp-anchored countdown with live status-bar timer, Flip-to-Focus, Soft Lock, and 6 procedural themes.</span></p></div>
+          <div class="feature-card reveal"><h3><span class="lang-ar">المشاريع والمهام والعادات اليومية</span><span class="lang-en">Projects, Tasks &amp; Daily Habits</span></h3><p><span class="lang-ar">تنظيم المهام الفرعية و&laquo;يومي&raquo; والأولويات وتقديرات بومودورو، مع عادات يومية وأسبوعية وتذكيرات محلية.</span><span class="lang-en">Organize subtasks, My Day, priorities, Pomodoro estimates, recurring daily/weekly habits, and reminders.</span></p></div>
+          <div class="feature-card reveal"><h3><span class="lang-ar">مازج صوتي ثنائي المسار</span><span class="lang-en">Dual-Track Ambient Mixer</span></h3><p><span class="lang-ar">امزج صوتين محيطين في وقت واحد مع تحكم مستقل بمستوى الصوت وحلقات سلسة دون فواصل.</span><span class="lang-en">Layer two ambient soundscapes simultaneously with independent volume sliders and gapless loops.</span></p></div>
+          <div class="feature-card reveal"><h3><span class="lang-ar">الإحصائيات والخريطة الحرارية والسلسلة</span><span class="lang-en">Insights, Heatmap &amp; Daily Streak</span></h3><p><span class="lang-ar">سجل الجلسات، رسوم بيانية أسبوعية وتوزيع المشاريع، خريطة تركيز حرارية، ومتابعة السلسلة اليومية وتجميدها.</span><span class="lang-en">Session calendar, weekly charts, project breakdown, GitHub-style focus heatmap, and daily streak tracking.</span></p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="../">
+            <svg class="brand-logo-svg" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="currentColor"/><path d="M16 7.5 23.5 16 16 24.5 8.5 16Z" fill="none" stroke="var(--bg)" stroke-width="2"/><circle cx="16" cy="16" r="2.2" fill="var(--bg)"/></svg>
+            <span><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+          </a>
+          <p><span class="lang-ar">مجموعة تطبيقات هادئة وموثوقة، مصممة لتعمل بسلاسة دون اتصال وتحترم خصوصية المستخدم.</span><span class="lang-en">Quiet, dependable mobile apps designed to work offline-first and respect user privacy.</span></p>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الإسلامية والقرآنية</span><span class="lang-en">Islamic &amp; Quran</span></h4>
+          <ul>
+            <li><a href="../ayaat/"><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></a></li>
+            <li><a href="../ghaith/"><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></a></li>
+            <li><a href="../itqan/"><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></a></li>
+            <li><a href="../atheer/"><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الأدوات والألعاب</span><span class="lang-en">Utilities &amp; Games</span></h4>
+          <ul>
+            <li><a href="../focusloop/">FocusLoop</a></li>
+            <li><a href="../spendly/">Spendly</a></li>
+            <li><a href="../snappdf/">SnapPDF</a></li>
+            <li><a href="../snapsave/">SnapSave</a></li>
+            <li><a href="../playbox/">PlayBox</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">التواصل والشفافية</span><span class="lang-en">Contact &amp; Trust</span></h4>
+          <ul>
+            <li><a href="mailto:alatharx10@gmail.com" class="mono">alatharx10@gmail.com</a></li>
+            <li><a href="https://ahmedelsersyx10.github.io/snapsave-releases/"><span class="lang-ar">إصدارات SnapSave</span><span class="lang-en">SnapSave Releases</span></a></li>
+            <li><a href="../app-ads.txt" class="mono">app-ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span><span class="lang-ar">© 2026 الأثر. جميع الحقوق محفوظة.</span><span class="lang-en">© 2026 Al-Athar. All rights reserved.</span></span>
+        <span class="mono">ahmedelsersyx10.github.io</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

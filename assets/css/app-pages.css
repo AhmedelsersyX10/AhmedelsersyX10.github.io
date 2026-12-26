@@ -269,6 +269,40 @@
   --accent-2: #14b8a6;
 }
 
+
+[data-app="focusloop"] {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --raised: #f1f5f9;
+  --hairline: rgba(15, 23, 42, 0.09);
+  --hairline-strong: rgba(15, 23, 42, 0.16);
+  --text-1: #0f172a;
+  --text-2: #475569;
+  --text-3: #64748b;
+  --accent: #4f46e5;
+  --accent-strong: #4338ca;
+  --accent-ink: #ffffff;
+  --accent-text: #4f46e5;
+  --accent-soft: rgba(79, 70, 229, 0.09);
+  --accent-2: #0d9488;
+}
+[data-app="focusloop"][data-theme="dark"] {
+  --bg: #0b0f17;
+  --surface: #131926;
+  --raised: #1c2436;
+  --hairline: rgba(241, 245, 249, 0.09);
+  --hairline-strong: rgba(241, 245, 249, 0.17);
+  --text-1: #f1f5f9;
+  --text-2: #94a3b8;
+  --text-3: #64748b;
+  --accent: #6366f1;
+  --accent-strong: #818cf8;
+  --accent-ink: #ffffff;
+  --accent-text: #818cf8;
+  --accent-soft: rgba(99, 102, 241, 0.14);
+  --accent-2: #14b8a6;
+}
+
 /* ===== App Hero (Asymmetric Split) ===== */
 
 .app-hero {
