@@ -1,0 +1,5 @@
+/* Elsersy Labs company identity; app icons and screenshots retain their own colors. */
+html[data-app],html:not([data-app]){--bg:#fcfaf5;--surface:#fffdf9;--raised:#f3eee4;--hairline:#ded6c8;--hairline-strong:#c9bcaa;--text-1:#201b15;--text-2:#645e54;--text-3:#645e54;--accent:#8b5113;--accent-strong:#70400d;--accent-ink:#fffaf1;--accent-text:#8b5113;--accent-soft:#efe0c6;--accent-2:#a7702d}
+html[data-theme=dark][data-app],html[data-theme=dark]:not([data-app]){--bg:#0b0c0d;--surface:#141516;--raised:#1b1b1a;--hairline:#2e2d29;--hairline-strong:#494237;--text-1:#fffaf1;--text-2:#bcb9b3;--text-3:#b2ada2;--accent:#edbd7a;--accent-strong:#ffdfa1;--accent-ink:#201607;--accent-text:#edbd7a;--accent-soft:#332719;--accent-2:#d99b52}
+.btn-primary{border-radius:50px;background:linear-gradient(115deg,#ffdca1,#e5ad60)!important;color:#201607!important;border-color:#e5ad60!important}
+.btn-secondary,.btn-quiet{border-radius:50px}.site-header{border-bottom:1px solid var(--hairline)}.brand-logo-svg{color:var(--accent)}

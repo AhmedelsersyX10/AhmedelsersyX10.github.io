@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="light" data-app="ghaith">
+<html lang="ar" dir="rtl" data-theme="dark" data-app="ghaith">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>غيث المسلم — غيث المسلم للقرآن والأذكار</title>
   <meta name="description" content="اقرأ القرآن واستمع إلى 246 قارئاً و179 إذاعة قرآن، مع مواقيت الصلاة، والأذكار، والأربعين النووية، وغريب القرآن، والتقويم الهجري." />
-  <link rel="canonical" href="https://ahmedelsersyx10.github.io/ghaith/" />
+  <link rel="canonical" href="https://elsersy-dev.ahmedelsersy101.workers.dev/ghaith/" />
   <meta property="og:title" content="Ghaith Muslim — Ghaith Muslim: Quran &amp; Prayer" />
   <meta property="og:description" content="Read the Quran, listen to 246 reciters and 179 radio stations, check prayer times, daily adhkar, Hadith, and Quran vocabulary." />
-  <meta property="og:image" content="https://ahmedelsersyx10.github.io/assets/icons/ghaith.webp" />
+  <meta property="og:image" content="https://elsersy-dev.ahmedelsersy101.workers.dev/assets/icons/ghaith.webp" />
   <meta name="theme-color" content="#f7f4ee" />
   <link rel="icon" href="../assets/icons/ghaith.webp" type="image/webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -20,14 +20,15 @@
   (function(){
     var d=document.documentElement;
     var q=new URLSearchParams(location.search).get('lang');
-    var l=q==='en'||q==='ar'?q:(function(){try{return localStorage.getItem('alathar_lang')}catch(e){return null}})();
+    var l=q==='en'||q==='ar'?q:(function(){try{return localStorage.getItem('elsersylabs_lang')}catch(e){return null}})();
     if(l!=='en'&&l!=='ar'){l='ar';}
     d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr');
-    var t=null;try{t=localStorage.getItem('alathar_theme')}catch(e){}
-    if(t!=='dark'&&t!=='light'){t='light';}
+    var t=null;try{t=localStorage.getItem('elsersylabs_theme')}catch(e){}
+    if(t!=='dark'&&t!=='light'){t='dark';}
     d.setAttribute('data-theme',t);
   })();
   </script>
+<link rel="stylesheet" href="../assets/css/brand-gold-v1.css">
 </head>
 <body data-title-ar="غيث المسلم — غيث المسلم للقرآن والأذكار" data-title-en="Ghaith Muslim — Ghaith Muslim: Quran &amp; Prayer">
   <a class="skip-link" href="#main"><span class="lang-ar">تخطي إلى المحتوى</span><span class="lang-en">Skip to content</span></a>
@@ -38,7 +39,7 @@
           <img class="brand-icon-img" src="../assets/icons/ghaith.webp" alt="Ghaith Muslim" width="28" height="28" />
           <span><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></span>
           <span class="brand-divider" aria-hidden="true"></span>
-          <span class="brand-sub"><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+          <span class="brand-sub"><span class="lang-ar">Elsersy Labs</span><span class="lang-en">Elsersy Labs</span></span>
         </a>
       
             <nav class="nav-links" aria-label="App">
@@ -60,7 +61,7 @@
     </div>
     <div class="mobile-drawer" data-mobile-drawer>
       
-            <a href="../"><span class="lang-ar">العودة إلى الأثر</span><span class="lang-en">Back to Al-Athar</span></a>
+            <a href="../"><span class="lang-ar">العودة إلى Elsersy Labs</span><span class="lang-en">Back to Elsersy Labs</span></a>
             <a href="#features"><span class="lang-ar">المميزات</span><span class="lang-en">Features</span></a>
             <a href="#privacy"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
             <a href="../ghaith/privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
@@ -72,7 +73,7 @@
       <div class="container">
         <a class="app-breadcrumb" href="../">
           <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
-          <span><span class="lang-ar">العودة إلى تطبيقات الأثر</span><span class="lang-en">Back to Al-Athar apps</span></span>
+          <span><span class="lang-ar">العودة إلى تطبيقات Elsersy Labs</span><span class="lang-en">Back to Elsersy Labs apps</span></span>
         </a>
         <div class="app-hero-grid">
           <div>
@@ -116,7 +117,7 @@
         <div class="gallery-head">
           <div>
             <div class="section-kicker"><span class="lang-ar">لقطات حقيقية من التطبيق</span><span class="lang-en">Official app screenshots</span></div>
-            <h2 class="section-title"><span class="lang-ar">شاهد الواجهة الفعلية قبل التحميل</span><span class="lang-en">Explore every screen in detail</span></h2>
+            <h2 class="section-title"><span class="lang-ar">استكشف شاشات التطبيق</span><span class="lang-en">Explore every screen in detail</span></h2>
           </div>
           <div class="gallery-nav">
             <button class="ctrl-btn ctrl-btn-icon" type="button" data-gallery-scroll="prev" aria-label="Previous screenshots"><svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></button>
@@ -195,7 +196,7 @@
           </div>
           <div class="spec-cell">
             <div class="spec-label"><span class="lang-ar">البريد الرسمي للدعم</span><span class="lang-en">Official support</span></div>
-            <div class="spec-val"><a class="mono" href="mailto:alatharx10@gmail.com">alatharx10@gmail.com</a></div>
+            <div class="spec-val"><a class="mono" href="mailto:elsersylabs@outlook.com">elsersylabs@outlook.com</a></div>
           </div>
         </div>
       </div>
@@ -234,7 +235,7 @@
     <section class="section-sm section-bordered">
       <div class="container">
         <div class="wing-header" style="margin-bottom:20px;">
-          <h3 class="wing-title"><span class="lang-ar">تطبيقات أخرى من الأثر</span><span class="lang-en">More from Al-Athar</span></h3>
+          <h3 class="wing-title"><span class="lang-ar">تطبيقات أخرى من Elsersy Labs</span><span class="lang-en">More from Elsersy Labs</span></h3>
           <a class="text-link" href="../"><span class="lang-ar">عرض الكل</span><span class="lang-en">View all</span> <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
         </div>
         <div class="sibling-grid"><a class="sibling-card" href="../ayaat/"><img src="../assets/icons/ayaat.webp" alt="Ayaat" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></strong><span><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span></div></a><a class="sibling-card" href="../itqan/"><img src="../assets/icons/itqan.webp" alt="Itqan" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></strong><span><span class="lang-ar">مجاني دون إنترنت</span><span class="lang-en">100% Offline</span></span></div></a><a class="sibling-card" href="../atheer/"><img src="../assets/icons/atheer.webp" alt="Atheer" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></strong><span><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span></div></a><a class="sibling-card" href="../spendly/"><img src="../assets/icons/spendly.webp" alt="Spendly" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">Spendly</span><span class="lang-en">Spendly</span></strong><span><span class="lang-ar">محلي 100%</span><span class="lang-en">Offline-first</span></span></div></a></div>
@@ -246,8 +247,8 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a class="brand-mark" href="../">
-            <svg class="brand-logo-svg" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="currentColor"/><path d="M16 7.5 23.5 16 16 24.5 8.5 16Z" fill="none" stroke="var(--bg)" stroke-width="2"/><circle cx="16" cy="16" r="2.2" fill="var(--bg)"/></svg>
-            <span><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+            <img src="../assets/brand/elsersy-gold.svg" width="32" height="32" alt="">
+            <span><span class="lang-ar">Elsersy Labs</span><span class="lang-en">Elsersy Labs</span></span>
           </a>
           <p><span class="lang-ar">مجموعة تطبيقات هادئة وموثوقة، مصممة لتعمل بسلاسة دون اتصال وتحترم خصوصية المستخدم.</span><span class="lang-en">Quiet, dependable mobile apps designed to work offline-first and respect user privacy.</span></p>
         </div>
@@ -274,25 +275,26 @@
           <ul>
             <li><a href="../snapsave/">SnapSave</a></li>
             <li><a href="../vidzip/">VidZip</a></li>
-            <li><a href="../indexpharma/"><span class="lang-ar">إندكس فارما</span><span class="lang-en">Index Pharma</span></a></li>
+            <li><a href="../indexpharma/"><span class="lang-ar">إندكس فارما · مشروع لعميل</span><span class="lang-en">Index Pharma · Client work</span></a></li>
             <li><a href="../playbox/">PlayBox</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4><span class="lang-ar">التواصل والشفافية</span><span class="lang-en">Contact & Trust</span></h4>
           <ul>
-            <li><a href="mailto:alatharx10@gmail.com" class="mono">alatharx10@gmail.com</a></li>
+            <li><a href="mailto:elsersylabs@outlook.com" class="mono">elsersylabs@outlook.com</a></li>
             <li><a href="https://ahmedelsersyx10.github.io/snapsave-releases/"><span class="lang-ar">إصدارات SnapSave</span><span class="lang-en">SnapSave Releases</span></a></li>
             <li><a href="../app-ads.txt" class="mono">app-ads.txt</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span><span class="lang-ar">© 2026 الأثر. جميع الحقوق محفوظة.</span><span class="lang-en">© 2026 Al-Athar. All rights reserved.</span></span>
+        <span><span class="lang-ar">© 2026 Elsersy Labs. جميع الحقوق محفوظة.</span><span class="lang-en">© 2026 Elsersy Labs. All rights reserved.</span></span>
         <span class="mono">ahmedelsersyx10.github.io</span>
       </div>
     </div>
   </footer>
-  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/site.js?v=elsersy-gold-1" defer></script>
 </body>
 </html>
+

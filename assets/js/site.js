@@ -6,8 +6,8 @@
   "use strict";
 
   var html = document.documentElement;
-  var LANG_KEY = "alathar_lang";
-  var THEME_KEY = "alathar_theme";
+  var LANG_KEY = "elsersylabs_lang";
+  var THEME_KEY = "elsersylabs_theme";
 
   function applyLang(lang, persist) {
     var safe = lang === "en" ? "en" : "ar";
