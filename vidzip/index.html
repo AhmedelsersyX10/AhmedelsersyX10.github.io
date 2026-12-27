@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light" data-app="vidzip">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VidZip — VidZip: ضغط الفيديو وصوت MP3</title>
+  <meta name="description" content="ضغط الفيديو بحد MB صارم مع قوالب واتساب و4K، وكشف أثقل الفيديوهات، وتحويل الفيديو إلى MP3، وتصغير حتى 50 صورة، وقص سريع محلياً 100%." />
+  <link rel="canonical" href="https://ahmedelsersyx10.github.io/vidzip/" />
+  <meta property="og:title" content="VidZip — VidZip: Video Compressor, MP3" />
+  <meta property="og:description" content="Hit exact MB size limits offline, scan largest videos, convert video to MP3, batch-resize up to 50 photos, and quick-trim locally." />
+  <meta property="og:image" content="https://ahmedelsersyx10.github.io/assets/icons/vidzip.webp" />
+  <meta name="theme-color" content="#f7f4ee" />
+  <link rel="icon" href="../assets/icons/vidzip.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../assets/css/core.css" />
+  <link rel="stylesheet" href="../assets/css/app-pages.css" />
+  <script>
+  (function(){
+    var d=document.documentElement;
+    var q=new URLSearchParams(location.search).get('lang');
+    var l=q==='en'||q==='ar'?q:(function(){try{return localStorage.getItem('alathar_lang')}catch(e){return null}})();
+    if(l!=='en'&&l!=='ar'){l='ar';}
+    d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    var t=null;try{t=localStorage.getItem('alathar_theme')}catch(e){}
+    if(t!=='dark'&&t!=='light'){t='light';}
+    d.setAttribute('data-theme',t);
+  })();
+  </script>
+</head>
+<body data-title-ar="VidZip — VidZip: ضغط الفيديو وصوت MP3" data-title-en="VidZip — VidZip: Video Compressor, MP3">
+  <a class="skip-link" href="#main"><span class="lang-ar">تخطي إلى المحتوى</span><span class="lang-en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="container header-inner">
+      
+        <a class="brand-mark" href="../vidzip/">
+          <img class="brand-icon-img" src="../assets/icons/vidzip.webp" alt="VidZip" width="28" height="28" />
+          <span><span class="lang-ar">VidZip</span><span class="lang-en">VidZip</span></span>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-sub"><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+        </a>
+      
+            <nav class="nav-links" aria-label="App">
+              <a class="nav-link" href="../"><span class="lang-ar">كل التطبيقات</span><span class="lang-en">All Apps</span></a>
+              <a class="nav-link" href="#features"><span class="lang-ar">المميزات</span><span class="lang-en">Features</span></a>
+              <a class="nav-link" href="#privacy"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+              <a class="nav-link" href="../vidzip/privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            </nav>
+      <div class="nav-actions">
+        <button class="ctrl-btn ctrl-btn-icon" type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <span data-icon-moon><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          <span data-icon-sun style="display:none"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.93 7.07 1.41-1.41m11.32-11.32 1.41-1.41"/></svg></span>
+        </button>
+        <button class="ctrl-btn" type="button" data-lang-toggle aria-label="Switch language to English">EN</button>
+        <button class="ctrl-btn ctrl-btn-icon menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Menu">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" data-mobile-drawer>
+      
+            <a href="../"><span class="lang-ar">العودة إلى الأثر</span><span class="lang-en">Back to Al-Athar</span></a>
+            <a href="#features"><span class="lang-ar">المميزات</span><span class="lang-en">Features</span></a>
+            <a href="#privacy"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+            <a href="../vidzip/privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            <a href="../vidzip/terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="app-hero">
+      <div class="container">
+        <a class="app-breadcrumb" href="../">
+          <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          <span><span class="lang-ar">العودة إلى تطبيقات الأثر</span><span class="lang-en">Back to Al-Athar apps</span></span>
+        </a>
+        <div class="app-hero-grid">
+          <div>
+            <div class="app-identity">
+              <img class="app-hero-icon" src="../assets/icons/vidzip.webp" alt="VidZip icon" width="68" height="68" />
+              <div>
+                <div class="app-hero-kicker"><span class="lang-ar">VidZip</span><span class="lang-en">VidZip</span> · <span class="lang-ar">محلي 100%</span><span class="lang-en">On-device media</span></div>
+                <div class="app-hero-meta mono">com.devahmedelsersy.vid_zip · v1.0.0</div>
+              </div>
+            </div>
+            <h1 class="app-hero-title"><span class="lang-ar">اضغط الفيديو لحد ميجابايت دقيق وحوّله إلى MP3 دون إنترنت</span><span class="lang-en">Compress videos to exact MB targets and extract MP3 offline</span></h1>
+            <p class="app-hero-sub"><span class="lang-ar">ضغط الفيديو بحد MB صارم مع قوالب واتساب و4K، وكشف أثقل الفيديوهات، وتحويل الفيديو إلى MP3، وتصغير حتى 50 صورة، وقص سريع محلياً 100%.</span><span class="lang-en">Hit exact MB size limits offline, scan largest videos, convert video to MP3, batch-resize up to 50 photos, and quick-trim locally.</span></p>
+            <div class="app-hero-actions">
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.devahmedelsersy.vid_zip" target="_blank" rel="noopener">
+                <span class="lang-ar">عرض على Google Play</span><span class="lang-en">View on Google Play</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="btn btn-secondary" href="./privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            </div>
+            <div class="app-trust-row"><span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg> <span class="lang-ar">صفر رفع سحابي لملفاتك</span><span class="lang-en">Zero cloud media uploads</span></span><span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> <span class="lang-ar">يزيل بيانات الموقع GPS افتراضياً</span><span class="lang-en">Strips GPS tags by default</span></span><span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg> <span class="lang-ar">يدعم 24 لغة واجهة</span><span class="lang-en">24 interface languages</span></span></div>
+          </div>
+          <div>
+            
+      <div class="hero-showcase">
+        <div class="hero-banner-frame">
+          <img class="lang-ar" src="../assets/media/vidzip-feature-ar.webp" alt="VidZip: ضغط الفيديو وصوت MP3" loading="eager" />
+          <img class="lang-en" src="../assets/media/vidzip-feature-en.webp" alt="VidZip: Video Compressor, MP3" loading="eager" />
+        </div>
+        <div class="hero-shots-trio">
+          <button class="shot-thumb-btn" type="button" data-shot-index="0" data-src-ar="../assets/screenshots/vidzip/ar/01.webp" data-src-en="../assets/screenshots/vidzip/en/01.webp" data-cap-ar="الشاشة الرئيسية" data-cap-en="Home Hub" aria-label="Home Hub"><img class="lang-ar" src="../assets/screenshots/vidzip/ar/01.webp" alt="الشاشة الرئيسية" loading="eager" /><img class="lang-en" src="../assets/screenshots/vidzip/en/01.webp" alt="Home Hub" loading="eager" /></button><button class="shot-thumb-btn" type="button" data-shot-index="1" data-src-ar="../assets/screenshots/vidzip/ar/02.webp" data-src-en="../assets/screenshots/vidzip/en/02.webp" data-cap-ar="ضغط الفيديو" data-cap-en="Video Compression" aria-label="Video Compression"><img class="lang-ar" src="../assets/screenshots/vidzip/ar/02.webp" alt="ضغط الفيديو" loading="eager" /><img class="lang-en" src="../assets/screenshots/vidzip/en/02.webp" alt="Video Compression" loading="eager" /></button><button class="shot-thumb-btn" type="button" data-shot-index="2" data-src-ar="../assets/screenshots/vidzip/ar/03.webp" data-src-en="../assets/screenshots/vidzip/en/03.webp" data-cap-ar="أكبر الفيديوهات" data-cap-en="Large Videos Scanner" aria-label="Large Videos Scanner"><img class="lang-ar" src="../assets/screenshots/vidzip/ar/03.webp" alt="أكبر الفيديوهات" loading="eager" /><img class="lang-en" src="../assets/screenshots/vidzip/en/03.webp" alt="Large Videos Scanner" loading="eager" /></button>
+        </div>
+      </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="screenshots" class="gallery-section">
+      <div class="container">
+        <div class="gallery-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">لقطات حقيقية من التطبيق</span><span class="lang-en">Official app screenshots</span></div>
+            <h2 class="section-title"><span class="lang-ar">شاهد الواجهة الفعلية قبل التحميل</span><span class="lang-en">Explore every screen in detail</span></h2>
+          </div>
+          <div class="gallery-nav">
+            <button class="ctrl-btn ctrl-btn-icon" type="button" data-gallery-scroll="prev" aria-label="Previous screenshots"><svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></button>
+            <button class="ctrl-btn ctrl-btn-icon" type="button" data-gallery-scroll="next" aria-label="Next screenshots"><svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-rail" data-gallery-rail>
+          <button class="gallery-card" type="button" data-shot-index="0" data-src-ar="../assets/screenshots/vidzip/ar/01.webp" data-src-en="../assets/screenshots/vidzip/en/01.webp" data-cap-ar="الشاشة الرئيسية" data-cap-en="Home Hub"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/vidzip/ar/01.webp" alt="الشاشة الرئيسية" loading="lazy" /><img class="lang-en" src="../assets/screenshots/vidzip/en/01.webp" alt="Home Hub" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">الشاشة الرئيسية</span><span class="lang-en">Home Hub</span></span></button><button class="gallery-card" type="button" data-shot-index="1" data-src-ar="../assets/screenshots/vidzip/ar/02.webp" data-src-en="../assets/screenshots/vidzip/en/02.webp" data-cap-ar="ضغط الفيديو" data-cap-en="Video Compression"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/vidzip/ar/02.webp" alt="ضغط الفيديو" loading="lazy" /><img class="lang-en" src="../assets/screenshots/vidzip/en/02.webp" alt="Video Compression" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">ضغط الفيديو</span><span class="lang-en">Video Compression</span></span></button><button class="gallery-card" type="button" data-shot-index="2" data-src-ar="../assets/screenshots/vidzip/ar/03.webp" data-src-en="../assets/screenshots/vidzip/en/03.webp" data-cap-ar="أكبر الفيديوهات" data-cap-en="Large Videos Scanner"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/vidzip/ar/03.webp" alt="أكبر الفيديوهات" loading="lazy" /><img class="lang-en" src="../assets/screenshots/vidzip/en/03.webp" alt="Large Videos Scanner" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">أكبر الفيديوهات</span><span class="lang-en">Large Videos Scanner</span></span></button><button class="gallery-card" type="button" data-shot-index="3" data-src-ar="../assets/screenshots/vidzip/ar/04.webp" data-src-en="../assets/screenshots/vidzip/en/04.webp" data-cap-ar="تحويل إلى MP3" data-cap-en="Video to MP3"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/vidzip/ar/04.webp" alt="تحويل إلى MP3" loading="lazy" /><img class="lang-en" src="../assets/screenshots/vidzip/en/04.webp" alt="Video to MP3" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">تحويل إلى MP3</span><span class="lang-en">Video to MP3</span></span></button><button class="gallery-card" type="button" data-shot-index="4" data-src-ar="../assets/screenshots/vidzip/ar/05.webp" data-src-en="../assets/screenshots/vidzip/en/05.webp" data-cap-ar="تصغير الصور" data-cap-en="Photo Resizer"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/vidzip/ar/05.webp" alt="تصغير الصور" loading="lazy" /><img class="lang-en" src="../assets/screenshots/vidzip/en/05.webp" alt="Photo Resizer" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">تصغير الصور</span><span class="lang-en">Photo Resizer</span></span></button><button class="gallery-card" type="button" data-shot-index="5" data-src-ar="../assets/screenshots/vidzip/ar/06.webp" data-src-en="../assets/screenshots/vidzip/en/06.webp" data-cap-ar="القص السريع" data-cap-en="Quick Trim"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/vidzip/ar/06.webp" alt="القص السريع" loading="lazy" /><img class="lang-en" src="../assets/screenshots/vidzip/en/06.webp" alt="Quick Trim" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">القص السريع</span><span class="lang-en">Quick Trim</span></span></button><button class="gallery-card" type="button" data-shot-index="6" data-src-ar="../assets/screenshots/vidzip/ar/07.webp" data-src-en="../assets/screenshots/vidzip/en/07.webp" data-cap-ar="سجل المهام" data-cap-en="History"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/vidzip/ar/07.webp" alt="سجل المهام" loading="lazy" /><img class="lang-en" src="../assets/screenshots/vidzip/en/07.webp" alt="History" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">سجل المهام</span><span class="lang-en">History</span></span></button><button class="gallery-card" type="button" data-shot-index="7" data-src-ar="../assets/screenshots/vidzip/ar/08.webp" data-src-en="../assets/screenshots/vidzip/en/08.webp" data-cap-ar="الإعدادات والخصوصية" data-cap-en="Settings &amp; Privacy"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/vidzip/ar/08.webp" alt="الإعدادات والخصوصية" loading="lazy" /><img class="lang-en" src="../assets/screenshots/vidzip/en/08.webp" alt="Settings &amp; Privacy" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">الإعدادات والخصوصية</span><span class="lang-en">Settings & Privacy</span></span></button>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="shot-lightbox" class="lightbox" aria-label="Screenshot preview">
+      <div class="lightbox-head">
+        <div>
+          <span class="lightbox-title" data-lb-title></span>
+          <span class="lightbox-counter" data-lb-count></span>
+        </div>
+        <button class="ctrl-btn ctrl-btn-icon" type="button" data-lb-close aria-label="Close">×</button>
+      </div>
+      <div class="lightbox-img-wrap">
+        <img data-lb-img src="" alt="" />
+      </div>
+      <div class="lightbox-foot">
+        <button class="btn btn-secondary btn-sm" type="button" data-lb-prev><svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg> <span class="lang-ar">السابقة</span><span class="lang-en">Prev</span></button>
+        <button class="btn btn-secondary btn-sm" type="button" data-lb-next><span class="lang-ar">التالية</span><span class="lang-en">Next</span> <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
+      </div>
+    </dialog>
+
+    <section id="features" class="section section-bordered">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">القدرات الأساسية</span><span class="lang-en">Core capabilities</span></div>
+            <h2 class="section-title"><span class="lang-ar">مصمم بعناية لتجربة يومية واضحة</span><span class="lang-en">Built for focused, everyday use</span></h2>
+          </div>
+        </div>
+        
+        <div class="features-grid">
+          <div class="feature-card span-2 reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="2"/><path d="m17 10 5-3v10l-5-3Z"/></svg></div><h3><span class="lang-ar">ضغط الفيديو بحد ميجابايت دقيق</span><span class="lang-en">Target exact MB limits</span></h3><p><span class="lang-ar">قوالب جاهزة لواتساب (720p) أو صغير وسريع (480p) أو HD متوازن مع دعم الضغط بالدفعات حتى 50 فيديو وتحويل HDR إلى SDR تلقائياً.</span><span class="lang-en">Presets for WhatsApp (720p), Small & Fast (480p), or balanced HD, batch compression up to 50 videos, and automatic HDR-to-SDR tone mapping.</span></p></div><div class="feature-card reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3Z"/></svg></div><h3><span class="lang-ar">تحويل الفيديو إلى MP3 محلياً</span><span class="lang-en">Local video-to-MP3 encoder</span></h3><p><span class="lang-ar">استخرج الصوت مباشرة من أي فيديو باستخدام ترميز LAME 3.100 المحلي دون إرسال ملفك لأي خادم.</span><span class="lang-en">Extract crisp MP3 audio locally via unmodified LAME 3.100 (GNU LGPL v2.0+) with zero cloud uploads.</span></p></div><div class="feature-card reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></div><h3><span class="lang-ar">فاحص المساحة وأثقل الفيديوهات</span><span class="lang-en">Large video storage scanner</span></h3><p><span class="lang-ar">اعثر بسرعة على أكبر الفيديوهات على جهازك لمراجعتها وضغطها بأمان، ولا يُحذف أي ملف أصلي إلا بعد تأكيدك الصريح.</span><span class="lang-en">Spot the heaviest videos taking up space on device. Originals are never deleted unless you explicitly confirm Android’s prompt.</span></p></div><div class="feature-card reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></div><h3><span class="lang-ar">تصغير 50 صورة وقص سريع</span><span class="lang-en">Batch photo resizer & quick trim</span></h3><p><span class="lang-ar">صغّر حتى 50 صورة دفعة واحدة أو قص بداية الفيديو ونهايته بسرعة قبل الضغط أو المشاركة.</span><span class="lang-en">Resize up to 50 photos in one batch and trim video start/end points before compressing or sharing.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section-sm">
+      <div class="container">
+        <div class="pledge-band reveal">
+          <div>
+            <div class="section-kicker"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg> <span class="lang-ar">الخصوصية والأمان</span><span class="lang-en">Privacy & trust</span></div>
+            <h2 class="section-title"><span class="lang-ar">معالجة محلية وإزالة تلقائية لموقع GPS</span><span class="lang-en">100% on-device with GPS stripping</span></h2>
+            <p class="section-desc"><span class="lang-ar">كل فيديوهاتك وصورك وصوتياتك تُعالج داخل هاتفك فقط، ويُعطّل النسخ الاحتياطي التلقائي لحماية سجل المعالجة.</span><span class="lang-en">Videos, audio, and photos never leave your device, and Android Auto Backup is disabled for internal databases.</span></p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;">
+              <a class="btn btn-secondary btn-sm" href="./privacy.html"><span class="lang-ar">قراءة سياسة الخصوصية الكاملة</span><span class="lang-en">Read full Privacy Policy</span></a>
+              <a class="btn btn-quiet btn-sm" href="./terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+            </div>
+          </div>
+          <ul class="pledge-list"><li><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><span><span class="lang-ar">تُزال بيانات الموقع (GPS) من الملفات المصدرة افتراضياً.</span><span class="lang-en">GPS location tags are stripped from exports by default.</span></span></li><li><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><span><span class="lang-ar">لا يشارك التطبيق أسماء الملفات أو المسارات مع Google AdMob.</span><span class="lang-en">No file names, URIs, or media GPS tags ever reach AdMob.</span></span></li><li><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><span><span class="lang-ar">تضمين مكتبة LAME 3.100 مفتوحة المصدر وفق رخصة GNU LGPL.</span><span class="lang-en">Includes unmodified LAME 3.100 under GNU LGPL v2.0+.</span></span></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="specs-grid reveal">
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">معرف الحزمة</span><span class="lang-en">Package ID</span></div>
+            <div class="spec-val mono">com.devahmedelsersy.vid_zip</div>
+          </div>
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">الإصدار الحالي</span><span class="lang-en">Current version</span></div>
+            <div class="spec-val mono">v1.0.0</div>
+          </div>
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">اللغات المدعومة</span><span class="lang-en">Supported languages</span></div>
+            <div class="spec-val num"><span class="lang-ar">24 لغة</span><span class="lang-en">24 languages</span></div>
+          </div>
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">البريد الرسمي للدعم</span><span class="lang-en">Official support</span></div>
+            <div class="spec-val"><a class="mono" href="mailto:alatharx10@gmail.com">alatharx10@gmail.com</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-bordered">
+      <div class="container-narrow">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">إجابات سريعة</span><span class="lang-en">FAQ</span></div>
+            <h2 class="section-title"><span class="lang-ar">الأسئلة الشائعة</span><span class="lang-en">Frequently asked questions</span></h2>
+          </div>
+        </div>
+        <div class="faq-list"><details class="faq-item reveal"><summary><span><span class="lang-ar">هل يرفع VidZip الفيديوهات إلى خادم للضغط؟</span><span class="lang-en">Does VidZip upload videos to compress them?</span></span><svg class="icon icon-sm faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="faq-body"><span class="lang-ar">إطلاقاً. جميع عمليات الضغط واستخراج MP3 وتصغير الصور والقص تجري محلياً بالكامل داخل جهازك.</span><span class="lang-en">Never. Compression, MP3 extraction, photo resizing, and trimming run 100% on your device.</span></div></details><details class="faq-item reveal"><summary><span><span class="lang-ar">هل يحذف VidZip الفيديو الأصلي تلقائياً؟</span><span class="lang-en">Does VidZip delete original files automatically?</span></span><svg class="icon icon-sm faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="faq-body"><span class="lang-ar">لا، لا يُحذف أي أصل إلا إذا ضغطت على حذف الأصل ووافقت على نافذة التأكيد في نظام أندرويد.</span><span class="lang-en">No. Original media is deleted only after you tap Delete original and confirm Android’s system dialog.</span></div></details><details class="faq-item reveal"><summary><span><span class="lang-ar">هل تبقى إحداثيات الموقع داخل الملفات المضغوطة؟</span><span class="lang-en">Is GPS metadata kept in exported files?</span></span><svg class="icon icon-sm faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="faq-body"><span class="lang-ar">لا، تُزال بيانات GPS افتراضياً، ويمكنك تفعيل خيار الاحتفاظ بها يدوياً من الإعدادات عند رغبتك.</span><span class="lang-en">No. GPS metadata is stripped by default unless you explicitly enable Keep location metadata in Settings.</span></div></details></div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2><span class="lang-ar">ابدأ مع VidZip اليوم</span><span class="lang-en">Start with VidZip today</span></h2>
+            <p><span class="lang-ar">VidZip: ضغط الفيديو وصوت MP3</span><span class="lang-en">VidZip: Video Compressor, MP3</span></p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.devahmedelsersy.vid_zip" target="_blank" rel="noopener">
+              <span class="lang-ar">عرض على Google Play</span><span class="lang-en">View on Google Play</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="../"><span class="lang-ar">استعراض بقية التطبيقات</span><span class="lang-en">Explore other apps</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm section-bordered">
+      <div class="container">
+        <div class="wing-header" style="margin-bottom:20px;">
+          <h3 class="wing-title"><span class="lang-ar">تطبيقات أخرى من الأثر</span><span class="lang-en">More from Al-Athar</span></h3>
+          <a class="text-link" href="../"><span class="lang-ar">عرض الكل</span><span class="lang-en">View all</span> <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        </div>
+        <div class="sibling-grid"><a class="sibling-card" href="../ayaat/"><img src="../assets/icons/ayaat.webp" alt="Ayaat" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></strong><span><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span></div></a><a class="sibling-card" href="../ghaith/"><img src="../assets/icons/ghaith.webp" alt="Ghaith Muslim" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></strong><span><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span></div></a><a class="sibling-card" href="../itqan/"><img src="../assets/icons/itqan.webp" alt="Itqan" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></strong><span><span class="lang-ar">مجاني دون إنترنت</span><span class="lang-en">100% Offline</span></span></div></a><a class="sibling-card" href="../atheer/"><img src="../assets/icons/atheer.webp" alt="Atheer" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></strong><span><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span></div></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="../">
+            <svg class="brand-logo-svg" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="currentColor"/><path d="M16 7.5 23.5 16 16 24.5 8.5 16Z" fill="none" stroke="var(--bg)" stroke-width="2"/><circle cx="16" cy="16" r="2.2" fill="var(--bg)"/></svg>
+            <span><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+          </a>
+          <p><span class="lang-ar">مجموعة تطبيقات هادئة وموثوقة، مصممة لتعمل بسلاسة دون اتصال وتحترم خصوصية المستخدم.</span><span class="lang-en">Quiet, dependable mobile apps designed to work offline-first and respect user privacy.</span></p>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الإسلامية والقرآنية</span><span class="lang-en">Islamic & Quran</span></h4>
+          <ul>
+            <li><a href="../ayaat/"><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></a></li>
+            <li><a href="../ghaith/"><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></a></li>
+            <li><a href="../itqan/"><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></a></li>
+            <li><a href="../atheer/"><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الإنتاجية والأعمال</span><span class="lang-en">Productivity & Business</span></h4>
+          <ul>
+            <li><a href="../spendly/">Spendly</a></li>
+            <li><a href="../billcraft/">BillCraft</a></li>
+            <li><a href="../snappdf/">SnapPDF</a></li>
+            <li><a href="../focusloop/">FocusLoop</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الوسائط والصحة والألعاب</span><span class="lang-en">Media, Health & Games</span></h4>
+          <ul>
+            <li><a href="../snapsave/">SnapSave</a></li>
+            <li><a href="../vidzip/">VidZip</a></li>
+            <li><a href="../indexpharma/"><span class="lang-ar">إندكس فارما</span><span class="lang-en">Index Pharma</span></a></li>
+            <li><a href="../playbox/">PlayBox</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">التواصل والشفافية</span><span class="lang-en">Contact & Trust</span></h4>
+          <ul>
+            <li><a href="mailto:alatharx10@gmail.com" class="mono">alatharx10@gmail.com</a></li>
+            <li><a href="https://ahmedelsersyx10.github.io/snapsave-releases/"><span class="lang-ar">إصدارات SnapSave</span><span class="lang-en">SnapSave Releases</span></a></li>
+            <li><a href="../app-ads.txt" class="mono">app-ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span><span class="lang-ar">© 2026 الأثر. جميع الحقوق محفوظة.</span><span class="lang-en">© 2026 Al-Athar. All rights reserved.</span></span>
+        <span class="mono">ahmedelsersyx10.github.io</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

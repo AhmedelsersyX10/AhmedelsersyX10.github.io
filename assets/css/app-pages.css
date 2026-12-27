@@ -269,6 +269,138 @@
   --accent-2: #14b8a6;
 }
 
+[data-app="billcraft"] {
+  --bg: #f4f3ef;
+  --surface: #ffffff;
+  --raised: #eceae3;
+  --hairline: rgba(19, 32, 38, 0.1);
+  --hairline-strong: rgba(19, 32, 38, 0.19);
+  --text-1: #132026;
+  --text-2: #4a5860;
+  --text-3: #5f6d75;
+  --accent: #0f4c5c;
+  --accent-strong: #0b3b48;
+  --accent-ink: #ffffff;
+  --accent-text: #0f4c5c;
+  --accent-soft: rgba(15, 76, 92, 0.09);
+  --accent-2: #9a4a06;
+}
+[data-app="billcraft"][data-theme="dark"] {
+  --bg: #0e161a;
+  --surface: #162228;
+  --raised: #1e2e36;
+  --hairline: rgba(237, 242, 244, 0.1);
+  --hairline-strong: rgba(237, 242, 244, 0.18);
+  --text-1: #edf2f4;
+  --text-2: #a8b8c0;
+  --text-3: #8699a3;
+  --accent: #63bacb;
+  --accent-strong: #87cad8;
+  --accent-ink: #0a1d22;
+  --accent-text: #6ec2d2;
+  --accent-soft: rgba(99, 186, 203, 0.14);
+  --accent-2: #f2b85e;
+}
+
+[data-app="focusloop"] {
+  --bg: #f4f1ea;
+  --surface: #fffdf9;
+  --raised: #eae5da;
+  --hairline: rgba(23, 26, 33, 0.09);
+  --hairline-strong: rgba(23, 26, 33, 0.17);
+  --text-1: #171a21;
+  --text-2: #4e5563;
+  --text-3: #5b6270;
+  --accent: #234fd6;
+  --accent-strong: #1a3fb3;
+  --accent-ink: #ffffff;
+  --accent-text: #234fd6;
+  --accent-soft: rgba(35, 79, 214, 0.09);
+  --accent-2: #0a6e64;
+}
+[data-app="focusloop"][data-theme="dark"] {
+  --bg: #0e1117;
+  --surface: #161b24;
+  --raised: #202736;
+  --hairline: rgba(242, 239, 233, 0.09);
+  --hairline-strong: rgba(242, 239, 233, 0.17);
+  --text-1: #f2efe9;
+  --text-2: #9ca4b3;
+  --text-3: #8993a4;
+  --accent: #6e90ff;
+  --accent-strong: #90abff;
+  --accent-ink: #0b1020;
+  --accent-text: #7c9bff;
+  --accent-soft: rgba(110, 144, 255, 0.14);
+  --accent-2: #2dd4bf;
+}
+
+[data-app="vidzip"] {
+  --bg: #f2f5fa;
+  --surface: #ffffff;
+  --raised: #e8eef7;
+  --hairline: rgba(11, 18, 32, 0.09);
+  --hairline-strong: rgba(11, 18, 32, 0.17);
+  --text-1: #0b1220;
+  --text-2: #2e3b52;
+  --text-3: #4b5970;
+  --accent: #1a56db;
+  --accent-strong: #1444b2;
+  --accent-ink: #ffffff;
+  --accent-text: #1a56db;
+  --accent-soft: rgba(26, 86, 219, 0.09);
+  --accent-2: #0b627a;
+}
+[data-app="vidzip"][data-theme="dark"] {
+  --bg: #0b1120;
+  --surface: #121a2b;
+  --raised: #1a253b;
+  --hairline: rgba(241, 245, 249, 0.09);
+  --hairline-strong: rgba(241, 245, 249, 0.18);
+  --text-1: #f1f5f9;
+  --text-2: #a9b8cf;
+  --text-3: #8395b0;
+  --accent: #60a5fa;
+  --accent-strong: #93c5fd;
+  --accent-ink: #08182e;
+  --accent-text: #72b1fb;
+  --accent-soft: rgba(96, 165, 250, 0.14);
+  --accent-2: #22d3ee;
+}
+
+[data-app="indexpharma"] {
+  --bg: #f4f8f6;
+  --surface: #ffffff;
+  --raised: #e6efeb;
+  --hairline: rgba(15, 23, 42, 0.09);
+  --hairline-strong: rgba(15, 23, 42, 0.16);
+  --text-1: #0f172a;
+  --text-2: #3f4f4a;
+  --text-3: #566862;
+  --accent: #00694a;
+  --accent-strong: #005138;
+  --accent-ink: #ffffff;
+  --accent-text: #00694a;
+  --accent-soft: rgba(0, 105, 74, 0.09);
+  --accent-2: #0f172a;
+}
+[data-app="indexpharma"][data-theme="dark"] {
+  --bg: #0b1311;
+  --surface: #111d1a;
+  --raised: #192925;
+  --hairline: rgba(226, 245, 238, 0.09);
+  --hairline-strong: rgba(226, 245, 238, 0.17);
+  --text-1: #ecf5f1;
+  --text-2: #a5beb5;
+  --text-3: #7f9a90;
+  --accent: #67dbab;
+  --accent-strong: #8ae5be;
+  --accent-ink: #042114;
+  --accent-text: #67dbab;
+  --accent-soft: rgba(103, 219, 171, 0.13);
+  --accent-2: #94a3b8;
+}
+
 /* ===== App Hero (Asymmetric Split) ===== */
 
 .app-hero {

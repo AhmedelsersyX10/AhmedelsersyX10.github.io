@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light" data-app="billcraft">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BillCraft — BillCraft: صانع فواتير وعروض</title>
+  <meta name="description" content="فواتير مبيعات وعروض أسعار وإيصالات قبض PDF بترقيم تسلسلي، وحسابات عشرية دقيقة للضرائب والخصومات، وقوالب متعددة دون إنشاء حساب." />
+  <link rel="canonical" href="https://ahmedelsersyx10.github.io/billcraft/" />
+  <meta property="og:title" content="BillCraft — BillCraft: Invoice Maker PDF" />
+  <meta property="og:description" content="Professional PDF invoices, estimates, and receipts with precise tax/discount math, reusable templates, clients, items, and local reports." />
+  <meta property="og:image" content="https://ahmedelsersyx10.github.io/assets/icons/billcraft.webp" />
+  <meta name="theme-color" content="#f7f4ee" />
+  <link rel="icon" href="../assets/icons/billcraft.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../assets/css/core.css" />
+  <link rel="stylesheet" href="../assets/css/app-pages.css" />
+  <script>
+  (function(){
+    var d=document.documentElement;
+    var q=new URLSearchParams(location.search).get('lang');
+    var l=q==='en'||q==='ar'?q:(function(){try{return localStorage.getItem('alathar_lang')}catch(e){return null}})();
+    if(l!=='en'&&l!=='ar'){l='ar';}
+    d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    var t=null;try{t=localStorage.getItem('alathar_theme')}catch(e){}
+    if(t!=='dark'&&t!=='light'){t='light';}
+    d.setAttribute('data-theme',t);
+  })();
+  </script>
+</head>
+<body data-title-ar="BillCraft — BillCraft: صانع فواتير وعروض" data-title-en="BillCraft — BillCraft: Invoice Maker PDF">
+  <a class="skip-link" href="#main"><span class="lang-ar">تخطي إلى المحتوى</span><span class="lang-en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="container header-inner">
+      
+        <a class="brand-mark" href="../billcraft/">
+          <img class="brand-icon-img" src="../assets/icons/billcraft.webp" alt="BillCraft" width="28" height="28" />
+          <span><span class="lang-ar">BillCraft</span><span class="lang-en">BillCraft</span></span>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <span class="brand-sub"><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+        </a>
+      
+            <nav class="nav-links" aria-label="App">
+              <a class="nav-link" href="../"><span class="lang-ar">كل التطبيقات</span><span class="lang-en">All Apps</span></a>
+              <a class="nav-link" href="#features"><span class="lang-ar">المميزات</span><span class="lang-en">Features</span></a>
+              <a class="nav-link" href="#privacy"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+              <a class="nav-link" href="../billcraft/privacy-policy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            </nav>
+      <div class="nav-actions">
+        <button class="ctrl-btn ctrl-btn-icon" type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <span data-icon-moon><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          <span data-icon-sun style="display:none"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.93 7.07 1.41-1.41m11.32-11.32 1.41-1.41"/></svg></span>
+        </button>
+        <button class="ctrl-btn" type="button" data-lang-toggle aria-label="Switch language to English">EN</button>
+        <button class="ctrl-btn ctrl-btn-icon menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Menu">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" data-mobile-drawer>
+      
+            <a href="../"><span class="lang-ar">العودة إلى الأثر</span><span class="lang-en">Back to Al-Athar</span></a>
+            <a href="#features"><span class="lang-ar">المميزات</span><span class="lang-en">Features</span></a>
+            <a href="#privacy"><span class="lang-ar">الخصوصية</span><span class="lang-en">Privacy</span></a>
+            <a href="../billcraft/privacy-policy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            <a href="../billcraft/terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="app-hero">
+      <div class="container">
+        <a class="app-breadcrumb" href="../">
+          <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          <span><span class="lang-ar">العودة إلى تطبيقات الأثر</span><span class="lang-en">Back to Al-Athar apps</span></span>
+        </a>
+        <div class="app-hero-grid">
+          <div>
+            <div class="app-identity">
+              <img class="app-hero-icon" src="../assets/icons/billcraft.webp" alt="BillCraft icon" width="68" height="68" />
+              <div>
+                <div class="app-hero-kicker"><span class="lang-ar">BillCraft</span><span class="lang-en">BillCraft</span> · <span class="lang-ar">محلي دون حساب</span><span class="lang-en">Offline PDF</span></div>
+                <div class="app-hero-meta mono">com.devahmedelsersy.billcraft · v1.0.0</div>
+              </div>
+            </div>
+            <h1 class="app-hero-title"><span class="lang-ar">أنشئ فواتير وعروض أسعار وإيصالات PDF احترافية دون إنترنت</span><span class="lang-en">Create PDF invoices, estimates, and receipts offline in seconds</span></h1>
+            <p class="app-hero-sub"><span class="lang-ar">فواتير مبيعات وعروض أسعار وإيصالات قبض PDF بترقيم تسلسلي، وحسابات عشرية دقيقة للضرائب والخصومات، وقوالب متعددة دون إنشاء حساب.</span><span class="lang-en">Professional PDF invoices, estimates, and receipts with precise tax/discount math, reusable templates, clients, items, and local reports.</span></p>
+            <div class="app-hero-actions">
+              <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.devahmedelsersy.billcraft" target="_blank" rel="noopener">
+                <span class="lang-ar">عرض على Google Play</span><span class="lang-en">View on Google Play</span>
+                <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+              <a class="btn btn-secondary" href="./privacy-policy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            </div>
+            <div class="app-trust-row"><span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/></svg> <span class="lang-ar">تحويل عرض السعر لفاتورة بنقرة</span><span class="lang-en">Estimate to invoice in 1 tap</span></span><span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg> <span class="lang-ar">قاعدة SQLite محلية على جهازك</span><span class="lang-en">Private local SQLite</span></span><span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg> <span class="lang-ar">يدعم 11 لغة واجهة</span><span class="lang-en">11 interface languages</span></span></div>
+          </div>
+          <div>
+            
+      <div class="hero-showcase">
+        <div class="hero-banner-frame">
+          <img class="lang-ar" src="../assets/media/billcraft-feature-ar.webp" alt="BillCraft: صانع فواتير وعروض" loading="eager" />
+          <img class="lang-en" src="../assets/media/billcraft-feature-en.webp" alt="BillCraft: Invoice Maker PDF" loading="eager" />
+        </div>
+        <div class="hero-shots-trio">
+          <button class="shot-thumb-btn" type="button" data-shot-index="0" data-src-ar="../assets/screenshots/billcraft/ar/01.webp" data-src-en="../assets/screenshots/billcraft/en/01.webp" data-cap-ar="الشاشة الرئيسية" data-cap-en="Home Dashboard" aria-label="Home Dashboard"><img class="lang-ar" src="../assets/screenshots/billcraft/ar/01.webp" alt="الشاشة الرئيسية" loading="eager" /><img class="lang-en" src="../assets/screenshots/billcraft/en/01.webp" alt="Home Dashboard" loading="eager" /></button><button class="shot-thumb-btn" type="button" data-shot-index="1" data-src-ar="../assets/screenshots/billcraft/ar/02.webp" data-src-en="../assets/screenshots/billcraft/en/02.webp" data-cap-ar="معاينة الفاتورة PDF" data-cap-en="Invoice PDF Preview" aria-label="Invoice PDF Preview"><img class="lang-ar" src="../assets/screenshots/billcraft/ar/02.webp" alt="معاينة الفاتورة PDF" loading="eager" /><img class="lang-en" src="../assets/screenshots/billcraft/en/02.webp" alt="Invoice PDF Preview" loading="eager" /></button><button class="shot-thumb-btn" type="button" data-shot-index="2" data-src-ar="../assets/screenshots/billcraft/ar/03.webp" data-src-en="../assets/screenshots/billcraft/en/03.webp" data-cap-ar="قوالب المستندات" data-cap-en="Templates Studio" aria-label="Templates Studio"><img class="lang-ar" src="../assets/screenshots/billcraft/ar/03.webp" alt="قوالب المستندات" loading="eager" /><img class="lang-en" src="../assets/screenshots/billcraft/en/03.webp" alt="Templates Studio" loading="eager" /></button>
+        </div>
+      </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="screenshots" class="gallery-section">
+      <div class="container">
+        <div class="gallery-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">لقطات حقيقية من التطبيق</span><span class="lang-en">Official app screenshots</span></div>
+            <h2 class="section-title"><span class="lang-ar">شاهد الواجهة الفعلية قبل التحميل</span><span class="lang-en">Explore every screen in detail</span></h2>
+          </div>
+          <div class="gallery-nav">
+            <button class="ctrl-btn ctrl-btn-icon" type="button" data-gallery-scroll="prev" aria-label="Previous screenshots"><svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></button>
+            <button class="ctrl-btn ctrl-btn-icon" type="button" data-gallery-scroll="next" aria-label="Next screenshots"><svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery-rail" data-gallery-rail>
+          <button class="gallery-card" type="button" data-shot-index="0" data-src-ar="../assets/screenshots/billcraft/ar/01.webp" data-src-en="../assets/screenshots/billcraft/en/01.webp" data-cap-ar="الشاشة الرئيسية" data-cap-en="Home Dashboard"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/billcraft/ar/01.webp" alt="الشاشة الرئيسية" loading="lazy" /><img class="lang-en" src="../assets/screenshots/billcraft/en/01.webp" alt="Home Dashboard" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">الشاشة الرئيسية</span><span class="lang-en">Home Dashboard</span></span></button><button class="gallery-card" type="button" data-shot-index="1" data-src-ar="../assets/screenshots/billcraft/ar/02.webp" data-src-en="../assets/screenshots/billcraft/en/02.webp" data-cap-ar="معاينة الفاتورة PDF" data-cap-en="Invoice PDF Preview"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/billcraft/ar/02.webp" alt="معاينة الفاتورة PDF" loading="lazy" /><img class="lang-en" src="../assets/screenshots/billcraft/en/02.webp" alt="Invoice PDF Preview" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">معاينة الفاتورة PDF</span><span class="lang-en">Invoice PDF Preview</span></span></button><button class="gallery-card" type="button" data-shot-index="2" data-src-ar="../assets/screenshots/billcraft/ar/03.webp" data-src-en="../assets/screenshots/billcraft/en/03.webp" data-cap-ar="قوالب المستندات" data-cap-en="Templates Studio"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/billcraft/ar/03.webp" alt="قوالب المستندات" loading="lazy" /><img class="lang-en" src="../assets/screenshots/billcraft/en/03.webp" alt="Templates Studio" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">قوالب المستندات</span><span class="lang-en">Templates Studio</span></span></button><button class="gallery-card" type="button" data-shot-index="3" data-src-ar="../assets/screenshots/billcraft/ar/04.webp" data-src-en="../assets/screenshots/billcraft/en/04.webp" data-cap-ar="تسجيل المدفوعات" data-cap-en="Payments"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/billcraft/ar/04.webp" alt="تسجيل المدفوعات" loading="lazy" /><img class="lang-en" src="../assets/screenshots/billcraft/en/04.webp" alt="Payments" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">تسجيل المدفوعات</span><span class="lang-en">Payments</span></span></button><button class="gallery-card" type="button" data-shot-index="4" data-src-ar="../assets/screenshots/billcraft/ar/05.webp" data-src-en="../assets/screenshots/billcraft/en/05.webp" data-cap-ar="كل المستندات" data-cap-en="All Documents"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/billcraft/ar/05.webp" alt="كل المستندات" loading="lazy" /><img class="lang-en" src="../assets/screenshots/billcraft/en/05.webp" alt="All Documents" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">كل المستندات</span><span class="lang-en">All Documents</span></span></button><button class="gallery-card" type="button" data-shot-index="5" data-src-ar="../assets/screenshots/billcraft/ar/06.webp" data-src-en="../assets/screenshots/billcraft/en/06.webp" data-cap-ar="العملاء" data-cap-en="Clients"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/billcraft/ar/06.webp" alt="العملاء" loading="lazy" /><img class="lang-en" src="../assets/screenshots/billcraft/en/06.webp" alt="Clients" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">العملاء</span><span class="lang-en">Clients</span></span></button><button class="gallery-card" type="button" data-shot-index="6" data-src-ar="../assets/screenshots/billcraft/ar/07.webp" data-src-en="../assets/screenshots/billcraft/en/07.webp" data-cap-ar="الأصناف والخدمات" data-cap-en="Items &amp; Services"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/billcraft/ar/07.webp" alt="الأصناف والخدمات" loading="lazy" /><img class="lang-en" src="../assets/screenshots/billcraft/en/07.webp" alt="Items &amp; Services" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">الأصناف والخدمات</span><span class="lang-en">Items & Services</span></span></button><button class="gallery-card" type="button" data-shot-index="7" data-src-ar="../assets/screenshots/billcraft/ar/08.webp" data-src-en="../assets/screenshots/billcraft/en/08.webp" data-cap-ar="التقارير المالية" data-cap-en="Reports"><div class="gallery-frame"><img class="lang-ar" src="../assets/screenshots/billcraft/ar/08.webp" alt="التقارير المالية" loading="lazy" /><img class="lang-en" src="../assets/screenshots/billcraft/en/08.webp" alt="Reports" loading="lazy" /></div><span class="gallery-caption"><span class="lang-ar">التقارير المالية</span><span class="lang-en">Reports</span></span></button>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="shot-lightbox" class="lightbox" aria-label="Screenshot preview">
+      <div class="lightbox-head">
+        <div>
+          <span class="lightbox-title" data-lb-title></span>
+          <span class="lightbox-counter" data-lb-count></span>
+        </div>
+        <button class="ctrl-btn ctrl-btn-icon" type="button" data-lb-close aria-label="Close">×</button>
+      </div>
+      <div class="lightbox-img-wrap">
+        <img data-lb-img src="" alt="" />
+      </div>
+      <div class="lightbox-foot">
+        <button class="btn btn-secondary btn-sm" type="button" data-lb-prev><svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg> <span class="lang-ar">السابقة</span><span class="lang-en">Prev</span></button>
+        <button class="btn btn-secondary btn-sm" type="button" data-lb-next><span class="lang-ar">التالية</span><span class="lang-en">Next</span> <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></button>
+      </div>
+    </dialog>
+
+    <section id="features" class="section section-bordered">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">القدرات الأساسية</span><span class="lang-en">Core capabilities</span></div>
+            <h2 class="section-title"><span class="lang-ar">مصمم بعناية لتجربة يومية واضحة</span><span class="lang-en">Built for focused, everyday use</span></h2>
+          </div>
+        </div>
+        
+        <div class="features-grid">
+          <div class="feature-card span-2 reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/></svg></div><h3><span class="lang-ar">فواتير وعروض أسعار وإيصالات قبض</span><span class="lang-en">Invoices, estimates & receipts</span></h3><p><span class="lang-ar">أصدر مستندات مرقّمة تسلسلياً، وحوّل عرض السعر مباشرة إلى فاتورة دون إعادة كتابة، واربط إيصالات القبض النقدية أو الجزئية بالفواتير.</span><span class="lang-en">Issue sequentially numbered documents, convert estimates directly into invoices, and link full or partial cash receipts to existing invoices.</span></p></div><div class="feature-card reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 4 4 5-6"/></svg></div><h3><span class="lang-ar">حساب عشري دقيق وضرائب مرنة</span><span class="lang-en">Exact decimal & tax engine</span></h3><p><span class="lang-ar">محرك حساب عشري يمنع أخطاء التقريب مع خصومات على البند أو المستند، وضرائب موحدة أو لكل بند، ورسوم شحن إضافية.</span><span class="lang-en">Fixed-precision decimal math prevents rounding drift across line-item or document discounts, single or per-item taxes, and shipping.</span></p></div><div class="feature-card reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></div><h3><span class="lang-ar">قوالب PDF وهوية نشاطك</span><span class="lang-en">Templates & business branding</span></h3><p><span class="lang-ar">خصّص شعار نشاطك والتوقيع والألوان واختر من قوالب متعددة لتصدير فواتير عربية وإنجليزية مرتبة وجاهزة للمشاركة والطباعة.</span><span class="lang-en">Customize your logo, signature, and colors across polished PDF templates built for clean RTL Arabic and LTR English sharing.</span></p></div><div class="feature-card reveal"><div class="feature-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg></div><h3><span class="lang-ar">العملاء والأصناف والمدفوعات والتقارير</span><span class="lang-en">Clients, items & reports</span></h3><p><span class="lang-ar">احفظ بيانات عملائك وقائمة منتجاتك وخدماتك وتابع المستحقات والمدفوعات والتقارير المالية ونسخ SQLite الاحتياطية محلياً.</span><span class="lang-en">Manage reusable clients, items/services, payment tracking, summary reports, and CSV or SQLite local exports.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section-sm">
+      <div class="container">
+        <div class="pledge-band reveal">
+          <div>
+            <div class="section-kicker"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg> <span class="lang-ar">الخصوصية والأمان</span><span class="lang-en">Privacy & trust</span></div>
+            <h2 class="section-title"><span class="lang-ar">بيانات نشاطك داخل جهازك فقط</span><span class="lang-en">Your business ledger stays on device</span></h2>
+            <p class="section-desc"><span class="lang-ar">لا يطلب BillCraft إنشاء حساب ولا يرفع فواتيرك أو أسماء عملائك أو شعاراتك إلى أي خادم خارجي.</span><span class="lang-en">BillCraft requires no account and never sends invoice contents, client names, or amounts to external servers.</span></p>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;">
+              <a class="btn btn-secondary btn-sm" href="./privacy-policy.html"><span class="lang-ar">قراءة سياسة الخصوصية الكاملة</span><span class="lang-en">Read full Privacy Policy</span></a>
+              <a class="btn btn-quiet btn-sm" href="./terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+            </div>
+          </div>
+          <ul class="pledge-list"><li><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><span><span class="lang-ar">جميع الفواتير والعملاء والتوقيعات مخزّنة في قاعدة SQLite خاصة بالتطبيق.</span><span class="lang-en">Invoices, clients, and signatures stay in an app-private SQLite database.</span></span></li><li><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><span><span class="lang-ar">التحقق من مشتريات Pro يتم بهوية مجهولة عبر RevenueCat و Google Play.</span><span class="lang-en">Pro purchases are verified anonymously via RevenueCat and Google Play.</span></span></li><li><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg><span><span class="lang-ar">خيار مسح بيانات النشاط متاح مباشرة من الإعدادات في أي وقت.</span><span class="lang-en">Wipe Business Data is available directly inside Settings.</span></span></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="specs-grid reveal">
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">معرف الحزمة</span><span class="lang-en">Package ID</span></div>
+            <div class="spec-val mono">com.devahmedelsersy.billcraft</div>
+          </div>
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">الإصدار الحالي</span><span class="lang-en">Current version</span></div>
+            <div class="spec-val mono">v1.0.0</div>
+          </div>
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">اللغات المدعومة</span><span class="lang-en">Supported languages</span></div>
+            <div class="spec-val num"><span class="lang-ar">11 لغة</span><span class="lang-en">11 languages</span></div>
+          </div>
+          <div class="spec-cell">
+            <div class="spec-label"><span class="lang-ar">البريد الرسمي للدعم</span><span class="lang-en">Official support</span></div>
+            <div class="spec-val"><a class="mono" href="mailto:alatharx10@gmail.com">alatharx10@gmail.com</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-bordered">
+      <div class="container-narrow">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker"><span class="lang-ar">إجابات سريعة</span><span class="lang-en">FAQ</span></div>
+            <h2 class="section-title"><span class="lang-ar">الأسئلة الشائعة</span><span class="lang-en">Frequently asked questions</span></h2>
+          </div>
+        </div>
+        <div class="faq-list"><details class="faq-item reveal"><summary><span><span class="lang-ar">هل يعمل BillCraft دون إنترنت؟</span><span class="lang-en">Does BillCraft work offline?</span></span><svg class="icon icon-sm faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="faq-body"><span class="lang-ar">نعم، إنشاء الفواتير وعروض الأسعار والإيصالات وتصدير PDF وإدارة العملاء تعمل بالكامل دون اتصال.</span><span class="lang-en">Yes. Creating invoices, estimates, receipts, PDF exports, and managing clients all work 100% offline.</span></div></details><details class="faq-item reveal"><summary><span><span class="lang-ar">هل الملفات المصدرة مشفرة؟</span><span class="lang-en">Are exported PDF or backup files encrypted?</span></span><svg class="icon icon-sm faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="faq-body"><span class="lang-ar">ملفات PDF و CSV ونسخ SQLite المصدرة غير مشفرة من التطبيق لتسهيل الطباعة والمشاركة، لذا يُنصح بحفظ النسخ في مكان آمن.</span><span class="lang-en">Exported PDF, CSV, and SQLite backup files are unencrypted by the app for easy printing and sharing. Store backups safely.</span></div></details><details class="faq-item reveal"><summary><span><span class="lang-ar">هل يتطلب استخدام التطبيق تسجيل حساب؟</span><span class="lang-en">Do I need an account?</span></span><svg class="icon icon-sm faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="faq-body"><span class="lang-ar">لا، افتح التطبيق وأنشئ أول فاتورة فوراً دون تسجيل دخول.</span><span class="lang-en">No. Open the app and issue your first invoice immediately without signing in.</span></div></details></div>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2><span class="lang-ar">ابدأ مع BillCraft اليوم</span><span class="lang-en">Start with BillCraft today</span></h2>
+            <p><span class="lang-ar">BillCraft: صانع فواتير وعروض</span><span class="lang-en">BillCraft: Invoice Maker PDF</span></p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.devahmedelsersy.billcraft" target="_blank" rel="noopener">
+              <span class="lang-ar">عرض على Google Play</span><span class="lang-en">View on Google Play</span>
+              <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="../"><span class="lang-ar">استعراض بقية التطبيقات</span><span class="lang-en">Explore other apps</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm section-bordered">
+      <div class="container">
+        <div class="wing-header" style="margin-bottom:20px;">
+          <h3 class="wing-title"><span class="lang-ar">تطبيقات أخرى من الأثر</span><span class="lang-en">More from Al-Athar</span></h3>
+          <a class="text-link" href="../"><span class="lang-ar">عرض الكل</span><span class="lang-en">View all</span> <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        </div>
+        <div class="sibling-grid"><a class="sibling-card" href="../ayaat/"><img src="../assets/icons/ayaat.webp" alt="Ayaat" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></strong><span><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span></div></a><a class="sibling-card" href="../ghaith/"><img src="../assets/icons/ghaith.webp" alt="Ghaith Muslim" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></strong><span><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span></div></a><a class="sibling-card" href="../itqan/"><img src="../assets/icons/itqan.webp" alt="Itqan" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></strong><span><span class="lang-ar">مجاني دون إنترنت</span><span class="lang-en">100% Offline</span></span></div></a><a class="sibling-card" href="../atheer/"><img src="../assets/icons/atheer.webp" alt="Atheer" width="40" height="40" loading="lazy" /><div><strong><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></strong><span><span class="lang-ar">بدون إعلانات</span><span class="lang-en">Ad-free</span></span></div></a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="../">
+            <svg class="brand-logo-svg" viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="currentColor"/><path d="M16 7.5 23.5 16 16 24.5 8.5 16Z" fill="none" stroke="var(--bg)" stroke-width="2"/><circle cx="16" cy="16" r="2.2" fill="var(--bg)"/></svg>
+            <span><span class="lang-ar">الأثر</span><span class="lang-en">Al-Athar</span></span>
+          </a>
+          <p><span class="lang-ar">مجموعة تطبيقات هادئة وموثوقة، مصممة لتعمل بسلاسة دون اتصال وتحترم خصوصية المستخدم.</span><span class="lang-en">Quiet, dependable mobile apps designed to work offline-first and respect user privacy.</span></p>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الإسلامية والقرآنية</span><span class="lang-en">Islamic & Quran</span></h4>
+          <ul>
+            <li><a href="../ayaat/"><span class="lang-ar">آيات</span><span class="lang-en">Ayaat</span></a></li>
+            <li><a href="../ghaith/"><span class="lang-ar">غيث المسلم</span><span class="lang-en">Ghaith Muslim</span></a></li>
+            <li><a href="../itqan/"><span class="lang-ar">إتقان</span><span class="lang-en">Itqan</span></a></li>
+            <li><a href="../atheer/"><span class="lang-ar">أثير</span><span class="lang-en">Atheer</span></a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الإنتاجية والأعمال</span><span class="lang-en">Productivity & Business</span></h4>
+          <ul>
+            <li><a href="../spendly/">Spendly</a></li>
+            <li><a href="../billcraft/">BillCraft</a></li>
+            <li><a href="../snappdf/">SnapPDF</a></li>
+            <li><a href="../focusloop/">FocusLoop</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">الوسائط والصحة والألعاب</span><span class="lang-en">Media, Health & Games</span></h4>
+          <ul>
+            <li><a href="../snapsave/">SnapSave</a></li>
+            <li><a href="../vidzip/">VidZip</a></li>
+            <li><a href="../indexpharma/"><span class="lang-ar">إندكس فارما</span><span class="lang-en">Index Pharma</span></a></li>
+            <li><a href="../playbox/">PlayBox</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4><span class="lang-ar">التواصل والشفافية</span><span class="lang-en">Contact & Trust</span></h4>
+          <ul>
+            <li><a href="mailto:alatharx10@gmail.com" class="mono">alatharx10@gmail.com</a></li>
+            <li><a href="https://ahmedelsersyx10.github.io/snapsave-releases/"><span class="lang-ar">إصدارات SnapSave</span><span class="lang-en">SnapSave Releases</span></a></li>
+            <li><a href="../app-ads.txt" class="mono">app-ads.txt</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span><span class="lang-ar">© 2026 الأثر. جميع الحقوق محفوظة.</span><span class="lang-en">© 2026 Al-Athar. All rights reserved.</span></span>
+        <span class="mono">ahmedelsersyx10.github.io</span>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1225,8 +1225,8 @@ html[lang="en"] .hero-title {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1fr;
-  gap: var(--s-8);
+  grid-template-columns: 1.3fr 1fr 1fr 1fr 1fr;
+  gap: var(--s-6);
 }
 
 .footer-brand p {
