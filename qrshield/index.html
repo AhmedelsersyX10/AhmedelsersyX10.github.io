@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark" data-app="qrshield">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QRShield — قارئ باركود و QR آمن</title>
+  <meta name="description" content="قارئ رمز QR والباركود بتركيز على الأمان: فحص الروابط قبل فتحها، مسح مجمع مع تصدير CSV، واستوديو تصميم رموز QR وبطاقات الواي فاي للطباعة." />
+  <link rel="canonical" href="https://elsersy-dev.ahmedelsersy101.workers.dev/qrshield/" />
+  <meta property="og:title" content="QRShield — Safe QR &amp; Barcode Scanner" />
+  <meta property="og:description" content="Instant QR &amp; barcode scanner with proactive Quishing link safety shield, batch CSV scanning, and custom QR &amp; printable Wi-Fi card studio." />
+  <meta property="og:image" content="https://elsersy-dev.ahmedelsersy101.workers.dev/assets/icons/qrshield.webp" />
+  <meta name="theme-color" content="#06241c" />
+  <link rel="icon" href="../assets/icons/qrshield.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../assets/css/core.css" />
+  <link rel="stylesheet" href="../assets/css/app-pages.css" />
+  <script>
+  (function(){
+    var d=document.documentElement;
+    var q=new URLSearchParams(location.search).get('lang');
+    var l=q==='en'||q==='ar'?q:(function(){try{return localStorage.getItem('elsersylabs_lang')}catch(e){return null}})();
+    if(l!=='en'&&l!=='ar'){l='ar';}
+    d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    var t=null;try{t=localStorage.getItem('elsersylabs_theme')}catch(e){}
+    if(t!=='dark'&&t!=='light'){t='dark';}
+    d.setAttribute('data-theme',t);
+  })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/brand-gold-v1.css">
+</head>
+<body data-title-ar="QRShield — قارئ باركود و QR آمن" data-title-en="QRShield — Safe QR &amp; Barcode Scanner">
+  <a class="skip-link" href="#main"><span class="lang-ar">تخطي إلى المحتوى</span><span class="lang-en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="../qrshield/">
+        <img class="brand-icon-img" src="../assets/icons/qrshield.webp" alt="QRShield" width="28" height="28" />
+        <span>QRShield</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">Elsersy Labs</span>
+      </a>
+      <nav class="nav-links" aria-label="App">
+        <a class="nav-link" href="../"><span class="lang-ar">كل التطبيقات</span><span class="lang-en">All Apps</span></a>
+        <a class="nav-link" href="#features"><span class="lang-ar">المميزات</span><span class="lang-en">Features</span></a>
+        <a class="nav-link" href="../qrshield/privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+        <a class="nav-link" href="../qrshield/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a>
+      </nav>
+      <div class="nav-actions">
+        <button class="ctrl-btn ctrl-btn-icon" type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <span data-icon-moon><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          <span data-icon-sun style="display:none"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.93 7.07 1.41-1.41m11.32-11.32 1.41-1.41"/></svg></span>
+        </button>
+        <button class="ctrl-btn" type="button" data-lang-toggle aria-label="Switch language to English">EN</button>
+        <button class="ctrl-btn ctrl-btn-icon menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Menu">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" data-mobile-drawer>
+      <a href="../"><span class="lang-ar">العودة إلى Elsersy Labs</span><span class="lang-en">Back to Elsersy Labs</span></a>
+      <a href="#features"><span class="lang-ar">المميزات</span><span class="lang-en">Features</span></a>
+      <a href="../qrshield/privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+      <a href="../qrshield/terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="app-hero">
+      <div class="container">
+        <a class="app-breadcrumb" href="../">
+          <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          <span><span class="lang-ar">العودة إلى تطبيقات Elsersy Labs</span><span class="lang-en">Back to Elsersy Labs apps</span></span>
+        </a>
+        <div class="app-hero-grid">
+          <div>
+            <div class="app-identity">
+              <img class="app-hero-icon" src="../assets/icons/qrshield.webp" alt="QRShield icon" width="68" height="68" />
+              <div>
+                <div class="app-hero-kicker">QRShield · <span class="lang-ar">أمان وخصوصية محلية</span><span class="lang-en">Privacy-first security</span></div>
+                <div class="app-hero-meta mono"><span class="lang-ar">قيد الاختبار</span><span class="lang-en">In testing</span> · com.devahmedelsersy.qrshield · v1.0.0</div>
+              </div>
+            </div>
+            <h1 class="app-hero-title"><span class="lang-ar">امسح رموز QR والباركود بأمان وتحقّق من الروابط قبل فتحها</span><span class="lang-en">Scan QR codes and barcodes safely — verify every link first</span></h1>
+            <p class="app-hero-sub"><span class="lang-ar">قارئ فوري بدون حسابات أو أذونات تخزين، يحميك من روابط التصيّد عبر فحص محلي وفك اختصار الروابط، مع مسح مجمع وتصدير CSV واستوديو تصميم رموز QR وبطاقات الواي فاي.</span><span class="lang-en">Instant local-first scanner with no accounts or storage permissions. Inspects URLs before opening, expands short links safely, scans batches to CSV, and designs custom QR codes and printable Wi-Fi cards.</span></p>
+            <div class="app-hero-actions">
+              <a class="btn btn-primary" href="#features"><span class="lang-ar">استكشف المميزات</span><span class="lang-en">Explore features</span></a>
+              <a class="btn btn-secondary" href="./privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            </div>
+            <div class="app-trust-row">
+              <span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> <span class="lang-ar">لا يفتح أي رابط تلقائياً</span><span class="lang-en">Zero auto-open links</span></span>
+              <span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 9h6v6H9z"/></svg> <span class="lang-ar">بلا أذونات صور أو موقع</span><span class="lang-en">No storage or location perms</span></span>
+              <span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg> <span class="lang-ar">يدعم 10 لغات عالمية</span><span class="lang-en">10 global languages</span></span>
+            </div>
+          </div>
+          <div>
+            <div class="hero-showcase">
+              <div class="hero-banner-frame">
+                <img class="lang-ar" src="../assets/media/qrshield-feature-ar.webp" alt="QRShield: قارئ باركود و QR آمن" loading="eager" />
+                <img class="lang-en" src="../assets/media/qrshield-feature-en.webp" alt="QRShield: Safe QR &amp; Barcode Scanner" loading="eager" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="legal-wrap">
+      <div class="container">
+        <div class="section-kicker"><span class="lang-ar">المميزات الرئيسية</span><span class="lang-en">Core Capabilities</span></div>
+        <h2 class="section-title"><span class="lang-ar">أداة واحدة تجمع الأمان والسرعة والتصميم</span><span class="lang-en">Built for safety, speed, and clean design</span></h2>
+        <div class="legal-card" style="margin-top:24px;">
+          <div class="lang-ar">
+            <section class="legal-section"><h2>1. درع حماية الروابط ومكافحة التصيّد (Quishing Shield)</h2><p>يُبرز النطاق الحقيقي للرابط ويكتشف فوراً محاولات التمويه مثل الروابط غير المشفرة HTTP، وملفات التنزيل المباشرة APK، وعناوين IP الخام، ونطاقات Punycode، كما يفك اختصار الروابط بأمان عبر HTTPS قبل أن تقرر الفتح.</p></section>
+            <section class="legal-section"><h2>2. مسح فوري ومتعدد المصادر دون إعلانات على الكاميرا</h2><p>يفتح مباشرةً على الكاميرا لمسح رموز QR وEAN-13 وUPC-A وCode 128 وPDF417 وData Matrix، مع دعم منتقي الصور الآمن، والمشاركة من التطبيقات الأخرى، ووضع المسح المجمع مع تصدير CSV متوافق مع العربية في Excel.</p></section>
+            <section class="legal-section"><h2>3. استوديو إنشاء QR وبطاقات الواي فاي للطباعة</h2><p>أنشئ رموز QR مخصصة بألوان وأشكال وشعار وسط مع قفل تلقائي لتصحيح الأخطاء العالي (H 30%)، وصمّم بطاقات ضيافة واي فاي بـ 4 قوالب جاهزة للطباعة، وبطاقتك الشخصية My QR دون إنترنت، وباركود المنتجات EAN-13 وUPC-A وCode 128.</p></section>
+            <section class="legal-section"><h2>4. سجل ذكي محلي ونسخ احتياطي آمن</h2><p>تصنيف تلقائي، وبحث فوري، ومفضلة، وملاحظات مخصصة، ونسخ احتياطي واستعادة بصيغة JSON دون حسابات سحابية، مع زر لمسح كلمات مرور الواي فاي المحفوظة بضغطة واحدة.</p></section>
+          </div>
+          <div class="lang-en">
+            <section class="legal-section"><h2>1. Safe Link &amp; Quishing Shield</h2><p>Highlights the true registrable domain (eTLD+1) and flags cleartext HTTP links, direct executable/APK downloads, raw IP hosts, Punycode homographs, and @ authority spoofing. Safely expands shortened HTTPS URLs before you decide to open them.</p></section>
+            <section class="legal-section"><h2>2. Zero-Friction Multi-Source &amp; Batch Scanning</h2><p>Opens directly to an ad-free live viewfinder supporting QR, EAN-13, UPC-A, Code 128, PDF417, and Data Matrix. Includes zero-permission Photo Picker gallery scanning, incoming Android share support, and continuous Batch Scan mode with UTF-8 BOM CSV export.</p></section>
+            <section class="legal-section"><h2>3. Custom QR &amp; Printable Wi-Fi Card Studio</h2><p>Design styled QR codes with custom palettes, shapes, and center logos protected by automatic High ECC (30%), craft print-ready Wi-Fi guest cards across 4 templates, store an offline My QR vCard, and generate validated EAN-13, UPC-A, and Code 128 barcodes.</p></section>
+            <section class="legal-section"><h2>4. Local-First Smart History &amp; Backup</h2><p>Categorized history, instant search, favorites, notes, idempotent JSON backup/restore without cloud accounts, and one-tap Wi-Fi password wipe right from Settings.</p></section>
+          </div>
+          <div class="legal-crosslinks">
+            <a class="btn btn-secondary btn-sm" href="./privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            <a class="btn btn-quiet btn-sm" href="./terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+            <a class="btn btn-quiet btn-sm" href="../"><span class="lang-ar">كل تطبيقات Elsersy Labs</span><span class="lang-en">All Elsersy Labs apps</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span><span class="lang-ar">© 2026 Elsersy Labs. جميع الحقوق محفوظة.</span><span class="lang-en">© 2026 Elsersy Labs. All rights reserved.</span></span>
+        <a href="../app-ads.txt" class="mono">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js?v=elsersy-gold-1" defer></script>
+</body>
+</html>
