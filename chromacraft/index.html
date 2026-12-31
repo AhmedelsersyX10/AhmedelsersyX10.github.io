@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark" data-app="chromacraft">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ChromaCraft — محرر صور احترافي دون إنترنت</title>
+  <meta name="description" content="عدّل صورة واحدة، احفظ أسلوبك، وطبّقه على باقي الصور. اكتب بالعربية مع التشكيل، واعزل الخلفية محلياً، وصدّر صورك بدقة عالية دون علامة مائية." />
+  <link rel="canonical" href="https://elsersy-dev.ahmedelsersy101.workers.dev/chromacraft/" />
+  <meta property="og:title" content="ChromaCraft — Offline Photo Editor &amp; Arabic Typography" />
+  <meta property="og:description" content="Edit one photo, save your style, and apply it across your batch. Write crisp Arabic &amp; English text, remove backgrounds on-device, and export clean HD without watermarks." />
+  <meta property="og:image" content="https://elsersy-dev.ahmedelsersy101.workers.dev/assets/media/chromacraft-feature-ar.webp" />
+  <meta name="theme-color" content="#101216" />
+  <link rel="icon" href="../assets/icons/chromacraft.webp" type="image/webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="../assets/css/core.css" />
+  <link rel="stylesheet" href="../assets/css/app-pages.css" />
+  <script>
+  (function(){
+    var d=document.documentElement;
+    var q=new URLSearchParams(location.search).get('lang');
+    var l=q==='en'||q==='ar'?q:(function(){try{return localStorage.getItem('elsersylabs_lang')}catch(e){return null}})();
+    if(l!=='en'&&l!=='ar'){l='ar';}
+    d.setAttribute('lang',l);d.setAttribute('dir',l==='ar'?'rtl':'ltr');
+    var t=null;try{t=localStorage.getItem('elsersylabs_theme')}catch(e){}
+    if(t!=='dark'&&t!=='light'){t='dark';}
+    d.setAttribute('data-theme',t);
+  })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/brand-gold-v1.css">
+</head>
+<body data-title-ar="ChromaCraft — محرر صور احترافي دون إنترنت" data-title-en="ChromaCraft — Offline Photo Editor &amp; Arabic Typography">
+  <a class="skip-link" href="#main"><span class="lang-ar">تخطي إلى المحتوى</span><span class="lang-en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="../chromacraft/">
+        <img class="brand-icon-img" src="../assets/icons/chromacraft.webp" alt="ChromaCraft" width="28" height="28" />
+        <span>ChromaCraft</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">Elsersy Labs</span>
+      </a>
+      <nav class="nav-links" aria-label="App">
+        <a class="nav-link" href="../"><span class="lang-ar">كل التطبيقات</span><span class="lang-en">All Apps</span></a>
+        <a class="nav-link" href="#features"><span class="lang-ar">المميزات</span><span class="lang-en">Features</span></a>
+        <a class="nav-link" href="../chromacraft/privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+        <a class="nav-link" href="../chromacraft/terms.html"><span class="lang-ar">الشروط</span><span class="lang-en">Terms</span></a>
+      </nav>
+      <div class="nav-actions">
+        <button class="ctrl-btn ctrl-btn-icon" type="button" data-theme-toggle aria-label="Toggle theme" aria-pressed="false">
+          <span data-icon-moon><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></span>
+          <span data-icon-sun style="display:none"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.07-14.93 1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2m-14.93 7.07 1.41-1.41m11.32-11.32 1.41-1.41"/></svg></span>
+        </button>
+        <button class="ctrl-btn" type="button" data-lang-toggle aria-label="Switch language to English">EN</button>
+        <button class="ctrl-btn ctrl-btn-icon menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Menu">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" data-mobile-drawer>
+      <a href="../"><span class="lang-ar">العودة إلى Elsersy Labs</span><span class="lang-en">Back to Elsersy Labs</span></a>
+      <a href="#features"><span class="lang-ar">المميزات</span><span class="lang-en">Features</span></a>
+      <a href="../chromacraft/privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+      <a href="../chromacraft/terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="app-hero">
+      <div class="container">
+        <a class="app-breadcrumb" href="../">
+          <svg class="icon icon-sm icon-dir" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>
+          <span><span class="lang-ar">العودة إلى تطبيقات Elsersy Labs</span><span class="lang-en">Back to Elsersy Labs apps</span></span>
+        </a>
+        <div class="app-hero-grid">
+          <div>
+            <div class="app-identity">
+              <img class="app-hero-icon" src="../assets/icons/chromacraft.webp" alt="ChromaCraft icon" width="68" height="68" />
+              <div>
+                <div class="app-hero-kicker">ChromaCraft · <span class="lang-ar">تحرير صور احترافي محلي</span><span class="lang-en">Offline-first photo studio</span></div>
+                <div class="app-hero-meta mono"><span class="lang-ar">قيد الاختبار</span><span class="lang-en">In testing</span> · com.devahmedelsersy.chroma.craft · v1.0.0</div>
+              </div>
+            </div>
+            <h1 class="app-hero-title"><span class="lang-ar">عدّل صورة واحدة، احفظ أسلوبك، وطبّقه على باقي الصور</span><span class="lang-en">Edit one photo, save your style, and apply it across your batch</span></h1>
+            <p class="app-hero-sub"><span class="lang-ar">اكتب بالعربية والإنجليزية مع التشكيل الكامل، واعزل الأشخاص والمنتجات محلياً على جهازك دون رفع أي صورة، وصدّر صورك بدقة عالية نظيفة دون علامة مائية أو حساب إلزامي.</span><span class="lang-en">Write crisp Arabic &amp; English typography with full diacritics, isolate people and products on-device without uploading photos, and export clean HD images with zero watermarks and no required account.</span></p>
+            <div class="app-hero-actions">
+              <a class="btn btn-primary" href="#features"><span class="lang-ar">استكشف المميزات</span><span class="lang-en">Explore features</span></a>
+              <a class="btn btn-secondary" href="./privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            </div>
+            <div class="app-trust-row">
+              <span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> <span class="lang-ar">لا يرفع أي صورة إلى أي خادم</span><span class="lang-en">Zero photo uploads</span></span>
+              <span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> <span class="lang-ar">تصدير HD نظيف دون علامة مائية</span><span class="lang-en">Watermark-free HD export</span></span>
+              <span class="trust-item"><svg class="icon icon-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 9h6v6H9z"/></svg> <span class="lang-ar">يعمل دون إنترنت وبلا حساب</span><span class="lang-en">Works offline, no account</span></span>
+            </div>
+          </div>
+          <div>
+            <div class="hero-showcase">
+              <div class="hero-banner-frame">
+                <img class="lang-ar" src="../assets/media/chromacraft-feature-ar.webp" alt="ChromaCraft: محرر صور احترافي دون إنترنت" loading="eager" />
+                <img class="lang-en" src="../assets/media/chromacraft-feature-en.webp" alt="ChromaCraft: Offline Photo Editor &amp; Arabic Typography" loading="eager" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="legal-wrap">
+      <div class="container">
+        <div class="section-kicker"><span class="lang-ar">المميزات الرئيسية</span><span class="lang-en">Core Capabilities</span></div>
+        <h2 class="section-title"><span class="lang-ar">كل ما تحتاجه لتجهيز صورك للنشر في مكان واحد</span><span class="lang-en">Everything you need to craft publish-ready photos locally</span></h2>
+        <div class="legal-card" style="margin-top:24px;">
+          <div class="lang-ar">
+            <section class="legal-section"><h2>1. ألوان دقيقة، 8 قنوات HSL، و40 مظهراً أصلياً</h2><p>تحكم كامل في الحرارة والسطوع والتباين والظلال والإضاءات والتشبع والحدة وتغميق الحواف، مع ضبط HSL لـ8 نطاقات لونية و40 مظهراً بصرياً أصلياً (Cinematic وPortrait وVintage وFood وB&amp;W) ومقارنة فورية قبل وبعد دون المساس بالأصل.</p></section>
+            <section class="legal-section"><h2>2. كتابة عربية وإنجليزية مثالية مع 25 خطاً مرخصاً</h2><p>يدعم الاتجاه التلقائي RTL وLTR والتشكيل الكامل دون تفكك الحروف، مع 25 خطاً مدمجاً برخصة OFL-1.1 (منها 12 خطاً عربياً)، إضافةً إلى 24 ملصقاً أصلياً، وأدوات الرسم والفسيفساء وإدارة الطبقات.</p></section>
+            <section class="legal-section"><h2>3. وصفات الألوان، الدفعات، الكولاج، والكاروسيل</h2><p>احفظ تعديلات الألوان كوصفة محلية وطبّقها على دفعة حتى 10 صور مع استثناء مستقل لكل صورة، أو اصنع كولاجاً من 60 تخطيطاً (2–10 صور)، أو قسّم بانوراما إلى 2–5 شرائح كاروسيل متصلة تماماً.</p></section>
+            <section class="legal-section"><h2>4. عزل الأشخاص والمنتجات على الجهاز وتصدير نظيف</h2><p>عزل محلي بالكامل عبر ML Kit بعد موافقتك على تنزيل النموذج لمرة واحدة، مع فرشاة وممحاة وتنعيم الحواف وخلفيات شفافة أو ملونة أو متدرجة أو مموهة أو صورة. يصدّر PNG بشفافية وJPEG بجودة قابلة للضبط مع إزالة بيانات الموقع GPS وEXIF افتراضياً.</p></section>
+            <section class="legal-section"><h2>5. خصوصية كاملة واستئناف تلقائي للمسودات</h2><p>تاريخ تراجع حتى 50 خطوة، واسترداد المسودات تلقائياً عند إغلاق التطبيق، وحماية كاملة للأصول الأصلية دون الكتابة فوقها أبداً. التصدير حتى دقة HD 1920 بكسل مجاني ونظيف دون علامة مائية.</p></section>
+          </div>
+          <div class="lang-en">
+            <section class="legal-section"><h2>1. Precision Color, 8-Band HSL &amp; 40 Original Looks</h2><p>Fine-tune temperature, brightness, contrast, shadows, highlights, saturation, sharpen, and vignette, adjust 8 HSL color bands independently, and apply 40 original looks across Cinematic, Portrait, Vintage, Food, and B&amp;W with instant before/after compare.</p></section>
+            <section class="legal-section"><h2>2. Native Arabic &amp; English Typography (25 Bundled Fonts)</h2><p>Built for flawless bidirectional text with full Arabic diacritics and ligatures across 25 OFL-1.1 licensed fonts (12 Arabic-supporting), 24 original vector stickers, brush &amp; mosaic tools, and reversible layer management.</p></section>
+            <section class="legal-section"><h2>3. Color Recipes, Batch Edits, 60 Collage Layouts &amp; Carousel</h2><p>Save color-only recipes and apply them across batches of up to 10 photos with per-photo overrides, compose collages with 60 unique layouts (2–10 photos), and slice seamless 2–5 panel panorama carousels.</p></section>
+            <section class="legal-section"><h2>4. On-Device Subject Cutout &amp; Clean Export</h2><p>Isolate people and products locally on your device using ML Kit (downloaded once with your explicit consent), refine edges with restore/erase brushes and feathering, choose transparent or styled backdrops, and export sRGB PNG or JPEG with GPS/EXIF metadata stripped by default.</p></section>
+            <section class="legal-section"><h2>5. Built for Reliability &amp; Privacy</h2><p>50-step undo/redo history, crash-safe draft recovery, non-destructive source handling, and watermark-free HD 1920px export offline without an account.</p></section>
+          </div>
+          <div class="legal-crosslinks">
+            <a class="btn btn-secondary btn-sm" href="./privacy.html"><span class="lang-ar">سياسة الخصوصية</span><span class="lang-en">Privacy Policy</span></a>
+            <a class="btn btn-quiet btn-sm" href="./terms.html"><span class="lang-ar">شروط الاستخدام</span><span class="lang-en">Terms of Use</span></a>
+            <a class="btn btn-quiet btn-sm" href="../"><span class="lang-ar">كل تطبيقات Elsersy Labs</span><span class="lang-en">All Elsersy Labs apps</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span><span class="lang-ar">© 2026 Elsersy Labs. جميع الحقوق محفوظة.</span><span class="lang-en">© 2026 Elsersy Labs. All rights reserved.</span></span>
+        <a href="../app-ads.txt" class="mono">app-ads.txt</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/js/site.js?v=elsersy-gold-1" defer></script>
+</body>
+</html>

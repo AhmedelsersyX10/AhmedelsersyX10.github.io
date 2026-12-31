@@ -122,6 +122,16 @@
     ]
   },
   {
+    "id": "chromacraft",
+    "ar": "ChromaCraft",
+    "en": "ChromaCraft",
+    "status": "testing",
+    "description": [
+      "محرر صور دون إنترنت: كتابة عربية بالتشكيل، وصفات ودفعات، كولاج، وعزل خلفية محلي.",
+      "Offline photo editor with Arabic typography, recipes, batch edits, collage and on-device cutout."
+    ]
+  },
+  {
     "id": "indexpharma",
     "ar": "إندكس فارما",
     "en": "Index Pharma",
